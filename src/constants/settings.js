@@ -6,7 +6,7 @@ const optionsValues = {
   },
 
   new_year_lights: {
-    name: "Անջատել լուսը",
+    name: "Անջատել լույսը",
     defaultValue: false,
     key: "s_ny_lights",
   },
