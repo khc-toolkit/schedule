@@ -4,6 +4,7 @@ import { Outlet } from "react-router-dom";
 // components
 import Header from "../../components/Header";
 import Snowfall from "../../components/Snowfall";
+import Navigation from "../../components/Navigation";
 
 // hooks
 import useSettingsOption from "../../customHooks/useSettingsOption";
@@ -23,6 +24,8 @@ export default function HomePage() {
     <div className={classes.root}>
       <Header />
       <Outlet />
+      <Navigation />
+
       {!isHideSnowFall && <Snowfall />}
     </div>
   );

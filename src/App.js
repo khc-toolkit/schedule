@@ -71,8 +71,6 @@ function App() {
           <Route path={routes.TASKS} element={<TasksPage />} />
         </Route>
       </Routes>
-
-      <Navigation />
     </div>
   );
 }
