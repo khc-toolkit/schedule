@@ -16,13 +16,8 @@
 }
 
 .headerText {
-  transform: translateY(5px);
   font-size: 1.7rem;
   text-shadow: 0 0 5px #ffffff8f;
-}
-
-.headerText:has(+ .lights) {
-  color: red;
 }
 
 .lights {
@@ -45,14 +40,15 @@
 }
 
 .light:nth-child(even) {
-  animation-delay: 2s;
+  animation-delay: 1.5s;
 }
 
 .light:nth-child(2),
 .light:nth-child(3),
+.light:nth-child(4),
 .light:nth-child(5),
 .light:nth-child(6) {
-  translate: 0 -10px;
+  translate: 0 -15px;
 }
 
 .offLights {
