@@ -10,19 +10,14 @@
   align-items: center;
   z-index: 100;
   overflow: hidden;
-  /* background: var(--bg-contrast); */
+  background: var(--bg-contrast);
   /* backdrop-filter: blur(20px); */
-  /* border-bottom: 1px solid var(--border); */
+  border-bottom: 1px solid var(--border);
 }
 
 .headerText {
   font-size: 1.7rem;
-  backdrop-filter: blur(10px);
-  padding: 10px 20px;
-  border-radius: 100px;
-  text-shadow:
-    0 0 5px #ffffff8f,
-    0 0 5px #00000080;
+  text-shadow: 0 0 5px #ffffff8f;
 }
 
 .lights {
@@ -45,14 +40,15 @@
 }
 
 .light:nth-child(even) {
-  animation-delay: 2s;
+  animation-delay: 1.5s;
 }
 
 .light:nth-child(2),
 .light:nth-child(3),
+.light:nth-child(4),
 .light:nth-child(5),
 .light:nth-child(6) {
-  translate: 0 -10px;
+  translate: 0 -15px;
 }
 
 .offLights {
