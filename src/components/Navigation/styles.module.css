@@ -15,3 +15,7 @@
   margin: auto;
   display: grid;
 }
+
+.menu {
+  border: none;
+}

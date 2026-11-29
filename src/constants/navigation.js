@@ -51,4 +51,4 @@ const NAVIGATION = [
   ),
 ];
 
-export default NAVIGATION.filter((d) => !d.disabled);
+export default NAVIGATION;

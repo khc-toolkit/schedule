@@ -1,14 +1,14 @@
 // libs
 import { useLocation } from "react-router-dom";
 
-// constants
-import routes from "../../constants/routes";
-
 // config
 import SETTINGS from "../../constants/settings";
 
 // hooks
 import useSettingsOption from "../../customHooks/useSettingsOption";
+
+// constants
+import routeTitles from "../../constants/routesTitles";
 
 // styles
 import classes from "./styles.module.css";
@@ -18,25 +18,11 @@ const { optionsValues } = SETTINGS;
 export default function Header() {
   const { pathname } = useLocation();
 
-  const routeLabels = {
-    [routes.EVENTS]: "Միջոցառումներ",
-    [routes.PRACTICE]: "Պրակտիկա",
-    [routes.SCHEDULE]: "Դասացուցակ",
-    [routes.SCHEDULE_WEEK]: "Դասացուցակ",
-    [routes.SETTINGS]: "Կարգավորումներ",
-    [routes.STORAGE]: "Տվյալներ",
-    [routes.INFO]: "Թարմացումներ",
-    [routes.GENERAL_INFO]: "Ընդհանուր ինֆո",
-    [routes.LECTURES]: "Դասախոսներ",
-    [routes.WEEK_ITEMS_COUNT]: "Դասերի քանակ",
-    [routes.TASKS]: "Անհատական աշխ․",
-  };
-
   return (
     <header className={classes.root}>
       <Lights />
       <h1 className={classes.headerText}>
-        {routeLabels[pathname] ?? "(none)"}
+        {routeTitles[pathname] ?? "(none)"}
       </h1>
     </header>
   );
