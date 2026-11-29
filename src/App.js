@@ -15,9 +15,6 @@ import LecturersPage from "./pages/LecturersPage";
 import WeekItemsCountPage from "./pages/WeekItemsCountPage";
 import TasksPage from "./pages/TasksPage";
 
-// components
-import Navigation from "./components/Navigation";
-
 // constants
 import routes from "./constants/routes";
 import { defaultRoute } from "./constants/routes";
