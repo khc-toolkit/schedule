@@ -1,0 +1,21 @@
+.root {
+  position: relative;
+  border: none;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  padding: 15px;
+  user-select: none;
+  -webkit-user-select: none; /* Safari, Chrome */
+  -moz-user-select: none; /* Firefox */
+  -ms-user-select: none; /* IE/Edge */
+  border-radius: 0;
+  color: var(--text);
+}
+
+.activeTab {
+  color: #fbbf24;
+  filter: drop-shadow(0px 0px 5px #f5c44898);
+}
