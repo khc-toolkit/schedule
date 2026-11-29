@@ -14,7 +14,7 @@ export default function NavLink({ data }) {
   const { route, icon, iconActive, version } = data;
   const { pathname } = useLocation();
 
-  const [isUpdated, update] = useVersion(version.key, version.version);
+  const [isUpdated, update] = useVersion(version?.key, version?.version);
 
   const isActiveRouter = pathname === route;
 
