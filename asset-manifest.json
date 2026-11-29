@@ -1,9 +1,9 @@
 {
   "files": {
     "main.css": "/schedule/static/css/main.a8ee1edf.css",
-    "main.js": "/schedule/static/js/main.97ac41eb.js",
+    "main.js": "/schedule/static/js/main.dfb7014a.js",
     "static/css/271.e08b3c86.chunk.css": "/schedule/static/css/271.e08b3c86.chunk.css",
-    "static/js/271.12275f94.chunk.js": "/schedule/static/js/271.12275f94.chunk.js",
+    "static/js/271.856085e2.chunk.js": "/schedule/static/js/271.856085e2.chunk.js",
     "static/js/21.9debc717.chunk.js": "/schedule/static/js/21.9debc717.chunk.js",
     "static/media/google_drive.png": "/schedule/static/media/google_drive.6b964744c0656d85645c.png",
     "static/media/theme-artemis_ii.png": "/schedule/static/media/theme-artemis_ii.6d7bfa137af121a44987.png",
@@ -20,13 +20,13 @@
     "static/media/theme.png": "/schedule/static/media/theme.c0db2c5d41796aa8add9.png",
     "index.html": "/schedule/index.html",
     "main.a8ee1edf.css.map": "/schedule/static/css/main.a8ee1edf.css.map",
-    "main.97ac41eb.js.map": "/schedule/static/js/main.97ac41eb.js.map",
+    "main.dfb7014a.js.map": "/schedule/static/js/main.dfb7014a.js.map",
     "271.e08b3c86.chunk.css.map": "/schedule/static/css/271.e08b3c86.chunk.css.map",
-    "271.12275f94.chunk.js.map": "/schedule/static/js/271.12275f94.chunk.js.map",
+    "271.856085e2.chunk.js.map": "/schedule/static/js/271.856085e2.chunk.js.map",
     "21.9debc717.chunk.js.map": "/schedule/static/js/21.9debc717.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.a8ee1edf.css",
-    "static/js/main.97ac41eb.js"
+    "static/js/main.dfb7014a.js"
   ]
 }
