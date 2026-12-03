@@ -27,17 +27,7 @@ export default function HomePage() {
     <div className={classes.root}>
       <Header />
 
-      <div
-        style={{
-          scale: isOpenSideMenu ? 0.95 : 1,
-          transition: ".4s",
-          filter: isOpenSideMenu && "blur(5px)",
-          maxHeight: "100dvh",
-          overflow: isOpenSideMenu ? "hidden" : "auto",
-        }}
-      >
-        <Outlet />
-      </div>
+      <Outlet />
 
       <Navigation
         isOpenSideMenu={isOpenSideMenu}

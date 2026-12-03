@@ -59,13 +59,13 @@ export default function EventCard({ data }) {
 
       <div className={`${classes.place} ${classes.withIcon}`}>
         <MdPlace />
-        <p>{place ?? "(հայտարարված չի)"}</p>
+        <p>{place ?? "(անհայտ)"}</p>
       </div>
 
       <div className={classes.dates}>
         <div className={`${classes.date} ${classes.withIcon}`}>
           <MdToday />
-          <p>{date ? dateFormat(date) : "(հայտարարված չի)"}</p>
+          <p>{date ? dateFormat(date) : "(անհայտ)"}</p>
         </div>
 
         {availableBefore && (

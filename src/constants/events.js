@@ -8,9 +8,11 @@ const allEvents = [
     "2026-12-07T00:00:00+04:00",
   ).setAvailableBefore("2026-12-15T00:00:00+04:00"),
 
-  new Event("Քննություններ", null, "2026-12-22T00:00:00+04:00")
-    .setAvailableBefore("2027-01-24T00:00:00+04:00")
-    .setIsExam(),
+  new Event(
+    "Քննություններ",
+    null,
+    "2026-12-22T00:00:00+04:00",
+  ).setAvailableBefore("2027-01-24T00:00:00+04:00"),
 ];
 
 allEvents.sort(
