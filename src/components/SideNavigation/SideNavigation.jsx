@@ -8,14 +8,12 @@ import classes from "./styles.module.css";
 export default function SideNavigation({ isOpenSideMenu, setIsOpenSideMenu }) {
   return (
     <div className={`${classes.root} ${isOpenSideMenu && classes.active}`}>
-      <div className={classes.links}>
-        {NAVIGATION.map((nav, ind) => (
-          <div key={ind}>
-            {nav.iconActive}
-            <p>{routeTitles[nav.route]}</p>
-          </div>
-        ))}
-      </div>
+      {NAVIGATION.map((nav, ind) => (
+        <div key={ind} className={classes.link}>
+          {nav.iconActive || nav.icon}
+          <p>{routeTitles[nav.route]}</p>
+        </div>
+      ))}
     </div>
   );
 }

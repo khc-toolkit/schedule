@@ -29,7 +29,7 @@ export default function HomePage() {
 
       <div
         style={{
-          scale: isOpenSideMenu ? 0.9 : 1,
+          scale: isOpenSideMenu ? 0.95 : 1,
           transition: ".4s",
           filter: isOpenSideMenu && "blur(5px)",
           maxHeight: "100dvh",

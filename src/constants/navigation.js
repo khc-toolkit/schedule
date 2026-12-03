@@ -20,10 +20,16 @@ class Nav {
     this.iconActive = iconActive;
     this.version = version;
     this.disabled = false;
+    this.fastNav = false;
   }
 
   disable() {
     this.disabled = true;
+    return this;
+  }
+
+  main() {
+    this.fastNav = true;
     return this;
   }
 }
@@ -36,19 +42,24 @@ const NAVIGATION = [
     <BsCalendar4Week size={36} />,
   ).disable(),
   new Nav(ROUTES.PRACTICE, <GoCommandPalette />).disable(),
-  new Nav(ROUTES.EVENTS, <FaStar size={41} />, <FiStar />, VERSIONS.EVENTS),
+  new Nav(
+    ROUTES.EVENTS,
+    <FaStar size={41} />,
+    <FiStar />,
+    VERSIONS.EVENTS,
+  ).main(),
   new Nav(
     ROUTES.GENERAL_INFO,
     <RiContactsFill />,
     <RiContactsLine />,
     VERSIONS.GENERAL_INFO,
-  ),
+  ).main(),
   new Nav(
     ROUTES.SETTINGS,
     <IoSettingsSharp />,
     <IoSettingsOutline />,
     VERSIONS.SETTINGS,
-  ),
+  ).main(),
 ];
 
 export default NAVIGATION;
