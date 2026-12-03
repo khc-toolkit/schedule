@@ -19,13 +19,15 @@ export default function NavLink({ data }) {
   const isActiveRouter = pathname === route;
 
   return (
-    <Link
-      to={route}
-      className={`${classes.root} ${isActiveRouter && classes.activeTab}`}
-      onClick={isUpdated && update}
-    >
-      {isActiveRouter ? icon : iconActive || icon}
+    <div className={classes.root}>
+      <Link
+        to={route}
+        className={`${classes.link} ${isActiveRouter && classes.activeTab}`}
+        onClick={isUpdated && update}
+      >
+        {isActiveRouter ? icon : iconActive || icon}
+      </Link>
       {isUpdated && <NotificationCircle />}
-    </Link>
+    </div>
   );
 }

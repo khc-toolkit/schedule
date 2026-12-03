@@ -24,6 +24,17 @@ import { listTypes } from "./latest";
 
 const updates = [
   {
+    version: "1.22.0",
+    list: [
+      [listTypes.text, "Ինֆոյի էջը տեղափոխվել է «Ընդհանուր ինֆո» բաժին"],
+      [listTypes.text, "«Ընդհանուր ինֆո» էջը բաժանվել է առանձին բաժինների"],
+      [
+        listTypes.text,
+        "Ավելացվել է նոր էջ՝ անհատական աշխատանքի ռեսուրսների համար",
+      ],
+    ],
+  },
+  {
     version: "1.21.1",
     list: [
       [listTypes.text, "Միացված է ամանորյա թեման"],
