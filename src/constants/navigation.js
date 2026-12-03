@@ -62,4 +62,6 @@ const NAVIGATION = [
   ).main(),
 ];
 
+// TODO: implement logic for Navigation component where showing main nam links and other all in menu
+
 export default NAVIGATION;
