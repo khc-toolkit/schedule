@@ -14,7 +14,10 @@ const PERSONAL_TASKS = [
     "https://drive.google.com/drive/folders/1iXgdKkmVkFzLkQzRm1zW2OsG0aaUPSWu",
     true,
   ),
-  new PersonalTask(ITEMS.armenianHistory),
+  new PersonalTask(
+    ITEMS.armenianHistory,
+    "https://drive.google.com/drive/folders/1CqtP0MKA9TESdIFG3ZyXy9J5-QQM7eAZ",
+  ),
   new PersonalTask(
     ITEMS.armenianLanguage,
     "https://drive.google.com/drive/folders/1EJqQ--1NBw8mdgKecKq6C7hiGIGRMubn",
