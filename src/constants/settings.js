@@ -11,6 +11,12 @@ const optionsValues = {
     key: "s_ny_lights",
   },
 
+  new_year_lights_hide: {
+    name: "Թաքցնել լույսը",
+    defaultValue: false,
+    key: "s_ny_lights_hide",
+  },
+
   new_year_snowfall: {
     name: "Անջատել ձյունը",
     defaultValue: false,

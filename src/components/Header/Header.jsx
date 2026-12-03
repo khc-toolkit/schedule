@@ -17,10 +17,11 @@ const { optionsValues } = SETTINGS;
 
 export default function Header() {
   const { pathname } = useLocation();
+  const [isHideLights] = useSettingsOption(optionsValues.new_year_lights_hide);
 
   return (
     <header className={classes.root}>
-      <Lights />
+      {!isHideLights && <Lights />}
       <h1 className={classes.headerText}>
         {routeTitles[pathname] ?? "(none)"}
       </h1>
