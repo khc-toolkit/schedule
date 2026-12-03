@@ -5,21 +5,23 @@ import { IoCloseOutline } from "react-icons/io5";
 // components
 import NavLink from "../NavLink/NavLink";
 
+// hooks
+import useNavigation from "../../customHooks/useNavigation";
+
 // constants
-import appModes, { defaultMode } from "../../constants/appModes";
 import NAVIGATION from "../../constants/navigation";
 
 // styles
 import classes from "./styles.module.css";
 
 export default function Navigation({ isOpenSideMenu, setIsOpenSideMenu }) {
-  const isScheduleMode = defaultMode === appModes.SCHEDULE;
-  const isPracticeMode = defaultMode === appModes.PRACTICE;
+  const { mainNav, isHasRestNav, isHasActiveRestNav } = useNavigation();
+  const filteredNavigation = NAVIGATION.filter((d) => !d.disabled && d.fastNav);
 
-  const filteredNavigation = NAVIGATION.filter((d) => !d.disabled);
+  const isShowBurgerMenu = isHasActiveRestNav;
 
   const panelStyles = {
-    gridTemplateColumns: `repeat(${filteredNavigation.length + 1}, 1fr)`,
+    gridTemplateColumns: `repeat(${filteredNavigation.length + (isHasRestNav && isShowBurgerMenu && 1)}, 1fr)`,
   };
 
   const toggleMenu = () => {
@@ -29,13 +31,19 @@ export default function Navigation({ isOpenSideMenu, setIsOpenSideMenu }) {
   return (
     <div className={classes.root}>
       <div className={classes.panel} style={panelStyles}>
-        {filteredNavigation.map((nav, ind) => (
+        {mainNav.map((nav, ind) => (
           <NavLink key={ind} data={nav} />
         ))}
 
-        <button className={classes.menu} onClick={toggleMenu}>
-          {isOpenSideMenu ? <IoCloseOutline size={50} /> : <IoMenu size={40} />}
-        </button>
+        {isHasRestNav && isShowBurgerMenu && (
+          <button className={classes.menu} onClick={toggleMenu}>
+            {isOpenSideMenu ? (
+              <IoCloseOutline size={50} />
+            ) : (
+              <IoMenu size={40} />
+            )}
+          </button>
+        )}
       </div>
     </div>
   );
