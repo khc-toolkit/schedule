@@ -8,6 +8,9 @@ import NotificationCircle from "../NotificationCircle";
 import useVersion from "../../customHooks/useVersion";
 import useSpecialTheme from "../../customHooks/useSpecialTheme";
 
+// constants
+import routeTitles from "../../constants/routesTitles";
+
 // styles
 import classes from "./styles.module.css";
 
@@ -29,6 +32,8 @@ export default function NavLink({ data }) {
       >
         {isActiveRouter ? icon : iconActive || icon}
       </Link>
+
+      <p className={classes.title}>{routeTitles[route]}</p>
       {isUpdated && <NotificationCircle />}
     </div>
   );

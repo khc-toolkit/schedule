@@ -44,7 +44,7 @@ const NAVIGATION = [
   new Nav(ROUTES.PRACTICE, <GoCommandPalette />).disable(),
   new Nav(
     ROUTES.EVENTS,
-    <FaStar size={41} />,
+    <FaStar size={40} />,
     <FiStar />,
     VERSIONS.EVENTS,
   ).main(),
