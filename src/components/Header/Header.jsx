@@ -6,6 +6,7 @@ import SETTINGS from "../../constants/settings";
 
 // hooks
 import useSettingsOption from "../../customHooks/useSettingsOption";
+import useSpecialTheme from "../../customHooks/useSpecialTheme";
 
 // constants
 import routeTitles from "../../constants/routesTitles";
@@ -17,12 +18,15 @@ const { optionsValues } = SETTINGS;
 
 export default function Header() {
   const { pathname } = useLocation();
-  const [isHideLights] = useSettingsOption(optionsValues.new_year_lights_hide);
+  const { isNewYear } = useSpecialTheme();
 
   return (
     <header className={classes.root}>
-      {!isHideLights && <Lights />}
-      <h1 className={classes.headerText}>
+      {isNewYear && <Lights />}
+
+      <h1
+        className={`${classes.headerText} ${isNewYear && classes.headerText_newYear}`}
+      >
         {routeTitles[pathname] ?? "(none)"}
       </h1>
     </header>

@@ -10,6 +10,7 @@ import SideNavigation from "../../components/SideNavigation";
 
 // hooks
 import useSettingsOption from "../../customHooks/useSettingsOption";
+import useSpecialTheme from "../../customHooks/useSpecialTheme";
 
 // config
 import SETTINGS from "../../constants/settings";
@@ -22,6 +23,7 @@ const { optionsValues } = SETTINGS;
 export default function HomePage() {
   const [isHideSnowFall] = useSettingsOption(optionsValues.new_year_snowfall);
   const [isOpenSideMenu, setIsOpenSideMenu] = useState(false);
+  const { isNewYear } = useSpecialTheme();
 
   return (
     <div className={classes.root}>
@@ -34,7 +36,7 @@ export default function HomePage() {
         setIsOpenSideMenu={setIsOpenSideMenu}
       />
 
-      {!isHideSnowFall && <Snowfall />}
+      {isNewYear && !isHideSnowFall && <Snowfall />}
       <SideNavigation
         isOpenSideMenu={isOpenSideMenu}
         setIsOpenSideMenu={setIsOpenSideMenu}

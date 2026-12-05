@@ -17,6 +17,10 @@
 
 .headerText {
   font-size: 1.7rem;
+  color: var(--text);
+}
+
+.headerText_newYear {
   text-shadow: 0 0 5px #ffffff8f;
 }
 

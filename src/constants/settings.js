@@ -1,4 +1,10 @@
 const optionsValues = {
+  specialTheme: {
+    name: "Հատուկ թեմա",
+    defaultValue: true,
+    key: "s_specialTheme",
+  },
+
   lessonIconsDisabled: {
     name: "Թաքցնել պատկերակները դասի քարտում",
     defaultValue: false,
@@ -9,12 +15,6 @@ const optionsValues = {
     name: "Անջատել լույսը",
     defaultValue: false,
     key: "s_ny_lights",
-  },
-
-  new_year_lights_hide: {
-    name: "Թաքցնել լույսը",
-    defaultValue: false,
-    key: "s_ny_lights_hide",
   },
 
   new_year_snowfall: {

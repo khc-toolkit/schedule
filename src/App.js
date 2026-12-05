@@ -15,6 +15,9 @@ import LecturersPage from "./pages/LecturersPage";
 import WeekItemsCountPage from "./pages/WeekItemsCountPage";
 import TasksPage from "./pages/TasksPage";
 
+// hooks
+import useSpecialTheme from "./customHooks/useSpecialTheme";
+
 // constants
 import routes from "./constants/routes";
 import { defaultRoute } from "./constants/routes";
@@ -25,8 +28,19 @@ import "./app.css";
 const InfoPage = lazy(() => import("./pages/InfoPage"));
 
 function App() {
+  const { isSpecialThemeActive, isNewYear, isHoliday } = useSpecialTheme();
+  let specialThemeClassName = "";
+
+  if (isSpecialThemeActive && isHoliday) {
+    if (isNewYear) {
+      specialThemeClassName = "newYear";
+    }
+  } else {
+    specialThemeClassName = "default";
+  }
+
   return (
-    <div>
+    <div className={specialThemeClassName}>
       <Routes>
         <Route path={routes.HOME} element={<HomePage />}>
           <Route index element={<Navigate to={defaultRoute} />} />

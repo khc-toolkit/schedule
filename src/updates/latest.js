@@ -14,7 +14,7 @@ const updates = {
   versions: [
     {
       version: "1.24.0",
-      list: [[listTypes.text, "Հնարավորություն թաքցնել լույսերը"]],
+      list: [[listTypes.text, "Հատուկ թեմա միացնելու հնարավորություն"]],
     },
 
     {

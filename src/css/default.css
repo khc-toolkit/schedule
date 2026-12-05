@@ -1,0 +1,40 @@
+:root:has(.default) {
+  /* semantic layer */
+  --bg: radial-gradient(circle at 50% 10%, #122e20 30%, #0c140e);
+  --bg-contrast: linear-gradient(#071b13, #022413);
+
+  --text: #ffffff;
+  --text-dim: #d8d8d8;
+  --text-negative: #0f0f0f;
+
+  --accent: #ebb40a;
+
+  --primary: #3d86f5;
+  --primary-shade: #2157a8;
+
+  --secondary: #30c2ae;
+  --secondary-shade: #179685;
+
+  /* base */
+  --error: #8a3535;
+
+  /* button */
+  --button-bg: var(--bg-contrast);
+  --button-bg-disabled: #696969;
+
+  /* surfaces */
+  --surface: #00000080;
+  --border: #053625;
+
+  /* message */
+  --message-color: #e7e7e7;
+  --message-border-color: #406e5b;
+  --message-bg: #1d3028;
+
+  /* lesson */
+  --lesson-timer-color: #1a1a1a;
+  --lesson-timer-bg: #c9c9c9;
+
+  /* notification */
+  --notification-bg: #ff0000;
+}
