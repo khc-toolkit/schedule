@@ -28,10 +28,10 @@ import "./app.css";
 const InfoPage = lazy(() => import("./pages/InfoPage"));
 
 function App() {
-  const { isSpecialThemeActive, isNewYear, isHoliday } = useSpecialTheme();
+  const { isSpecialThemeActive, isNewYear } = useSpecialTheme();
   let specialThemeClassName = "";
 
-  if (isSpecialThemeActive && isHoliday) {
+  if (isSpecialThemeActive) {
     if (isNewYear) {
       specialThemeClassName = "newYear";
     }

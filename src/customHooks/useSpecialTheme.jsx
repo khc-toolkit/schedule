@@ -16,7 +16,6 @@ export default function useSpecialTheme() {
     isSpecialThemeActive && activeHoliday === SPECIAL_THEMES.newYear;
 
   return {
-    isHoliday,
     isSpecialThemeActive,
     isNewYear,
   };
