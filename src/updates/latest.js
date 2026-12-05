@@ -1,7 +1,7 @@
 // constants
 import ROUTES from "../constants/routes";
 
-const lastUpdateAt = "2026-12-05T16:33:53.690Z";
+const lastUpdateAt = "2026-12-05T19:15:10.964Z";
 
 export const listTypes = {
   text: "text",
