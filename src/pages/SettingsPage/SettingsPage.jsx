@@ -5,6 +5,7 @@ import { RiArrowRightWideFill } from "react-icons/ri";
 
 // components
 import SettingsOption from "../../components/SettingsOption";
+import ThemeToggler from "../../components/ThemeToggler";
 
 // constants
 import routes from "../../constants/routes";
@@ -15,9 +16,12 @@ import classes from "./styles.module.css";
 
 export default function SettingsPage() {
   const { optionsValues, optionsKeys } = SETTINGS;
+  // TODO: theme
 
   return (
     <div className={classes.root}>
+      <ThemeToggler />
+
       {optionsKeys.map((optionKey) => (
         <SettingsOption
           optionData={optionsValues[optionKey]}
