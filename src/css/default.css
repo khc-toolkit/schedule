@@ -1,13 +1,14 @@
-:root:has(.default) {
+:root {
   /* semantic layer */
-  --bg: radial-gradient(circle at 50% 10%, #122e20 30%, #0c140e);
-  --bg-contrast: linear-gradient(#071b13, #022413);
+  --bg: #131313;
+  --bg-contrast: #333333;
+  --bg-html: #0c140e;
 
   --text: #ffffff;
   --text-dim: #d8d8d8;
   --text-negative: #0f0f0f;
 
-  --accent: #ebb40a;
+  --accent: #ffb60e;
 
   --primary: #3d86f5;
   --primary-shade: #2157a8;
@@ -24,12 +25,12 @@
 
   /* surfaces */
   --surface: #00000080;
-  --border: #053625;
+  --border: #4e4e4e;
 
   /* message */
   --message-color: #e7e7e7;
-  --message-border-color: #406e5b;
-  --message-bg: #1d3028;
+  --message-border-color: #f5bf41;
+  --message-bg: linear-gradient(135deg, #0000, 75%, #be922a);
 
   /* lesson */
   --lesson-timer-color: #1a1a1a;

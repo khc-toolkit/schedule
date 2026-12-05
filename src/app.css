@@ -10,7 +10,7 @@
 }
 
 html {
-  background-color: #0c140e;
+  background-color: var(--bg-html);
 }
 
 body {

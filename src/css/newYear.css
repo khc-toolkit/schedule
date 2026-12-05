@@ -2,6 +2,7 @@
   /* semantic layer */
   --bg: radial-gradient(circle at 50% 10%, #122e20 30%, #0c140e);
   --bg-contrast: linear-gradient(#071b13, #022413);
+  --bg-html: #0c140e;
 
   --text: #ffffff;
   --text-dim: #d8d8d8;
