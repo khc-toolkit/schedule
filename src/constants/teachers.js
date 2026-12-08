@@ -5,7 +5,7 @@ const TEACHERS = {
   A_Simonyan: "Ա․ Սիմոնյան",
   G_Gjulnazaryan: "Գ․ Գյուլնազարյան",
   A_Araqelyan: "Ա․ Առաքելյան",
-  A_Shamanyan: "Ա․ Շամանյան",
+  A_Shamamyan: "Ա․ Շամամյան",
   A_Dallaqyan: "Ա․ Դալլաքյան",
 };
 
