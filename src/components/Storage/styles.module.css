@@ -1,7 +1,6 @@
 .root {
   display: flex;
   flex-direction: column;
-  padding-bottom: 4.5rem;
   border-radius: 5px;
   text-wrap: balance;
   text-align: center;
