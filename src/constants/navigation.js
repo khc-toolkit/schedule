@@ -9,30 +9,12 @@ import { IoSettingsOutline, IoSettingsSharp } from "react-icons/io5";
 import { RiContactsLine } from "react-icons/ri";
 import { RiContactsFill } from "react-icons/ri";
 
+// classes
+import Nav from "../classes/Nav.class";
+
 // constants
 import ROUTES from "./routes";
 import VERSIONS from "./versions";
-
-class Nav {
-  constructor(route, icon, iconActive, version = null) {
-    this.route = route;
-    this.icon = icon;
-    this.iconActive = iconActive;
-    this.version = version;
-    this.disabled = false;
-    this.fastNav = false;
-  }
-
-  disable() {
-    this.disabled = true;
-    return this;
-  }
-
-  main() {
-    this.fastNav = true;
-    return this;
-  }
-}
 
 const NAVIGATION = [
   new Nav(ROUTES.SCHEDULE, <FaClock />, <FiClock />).disable(),

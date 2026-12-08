@@ -57,16 +57,20 @@ export default function EventCard({ data }) {
 
       <p className={classes.title}>{title}</p>
 
-      <div className={`${classes.place} ${classes.withIcon}`}>
-        <MdPlace />
-        <p>{place ?? "(անհայտ)"}</p>
-      </div>
+      {place && (
+        <div className={`${classes.place} ${classes.withIcon}`}>
+          <MdPlace />
+          <p>{place}</p>
+        </div>
+      )}
 
       <div className={classes.dates}>
-        <div className={`${classes.date} ${classes.withIcon}`}>
-          <MdToday />
-          <p>{date ? dateFormat(date) : "(անհայտ)"}</p>
-        </div>
+        {date && (
+          <div className={`${classes.date} ${classes.withIcon}`}>
+            <MdToday />
+            <p>{dateFormat(date)}</p>
+          </div>
+        )}
 
         {availableBefore && (
           <>

@@ -1,13 +1,22 @@
 // utils
 
 const months = [
-  "Հնվ", "Փտր", "Մրտ", "Ապր", 
-  "Մյս", "Հնս", "Հլս", "Օգս", 
-  "Սեպ", "Հոկ", "Նոյ", "Դեկ"
+  "Հնվ",
+  "Փտր",
+  "Մրտ",
+  "Ապր",
+  "Մյս",
+  "Հնս",
+  "Հլս",
+  "Օգս",
+  "Սեպ",
+  "Հոկ",
+  "Նոյ",
+  "Դեկ",
 ];
 
-export default function dateFormat(date) {
-  date = new Date(date);
+export default function dateFormat(inputDate, isShowTime = false) {
+  const date = new Date(inputDate);
 
   const year = date.getFullYear();
   const month = date.getMonth();
@@ -16,7 +25,17 @@ export default function dateFormat(date) {
   const hours = date.getHours();
   const minutes = date.getMinutes();
 
-  return `${day} ${months[month]} ${year === new Date().getFullYear() ? "" : year} ${format(hours)}:${format(minutes)}`;
+  let result = `${day} ${months[month]}`;
+
+  if (year !== new Date().getFullYear()) {
+    result += ` ${year}`;
+  }
+
+  if (!inputDate?.includes("00:00") || isShowTime) {
+    result += ` ${format(hours)}:${format(minutes)}`;
+  }
+
+  return result;
 }
 
 function format(value) {
