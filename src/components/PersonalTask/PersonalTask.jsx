@@ -7,32 +7,53 @@ import googleDriveImg from "../../assets/img/google_drive.png";
 // styles
 import classes from "./styles.module.css";
 
-export default function PersonalTask({ data }) {
-  const { title, link, shouldOnline } = data;
+export default function PersonalTask({ data, doneTask, undoneTask }) {
+  const { id, title, link, shouldOnline, isDone } = data;
+
+  const doneTaskHandler = () => {
+    doneTask(id);
+  };
+
+  const undoneTaskHandler = () => {
+    undoneTask(id);
+  };
 
   return (
-    <div className={classes.root}>
+    <div className={`${classes.root} ${isDone && classes.rootDone}`}>
       <h3 className={classes.title}>{title}</h3>
 
-      {link ? (
-        <Link to={link} target="_blank" className={classes.driveLink}>
-          <img
-            src={googleDriveImg}
-            alt="drive-logo"
-            className={classes.driveIcon}
-          />
-          <span>Google Drive</span>
-        </Link>
-      ) : (
-        <div className={classes.notReady}>
-          <p>Պատրաստ չի</p>
-        </div>
+      {!isDone && (
+        <>
+          {link ? (
+            <Link to={link} target="_blank" className={classes.driveLink}>
+              <img
+                src={googleDriveImg}
+                alt="drive-logo"
+                className={classes.driveIcon}
+              />
+              <span>Google Drive</span>
+            </Link>
+          ) : (
+            <div className={classes.notReady}>
+              <p>Պատրաստ չի</p>
+            </div>
+          )}
+
+          {shouldOnline && (
+            <div className={classes.sendOnline}>
+              <p>Ուղարկում ենք օնլայն</p>
+            </div>
+          )}
+        </>
       )}
 
-      {shouldOnline && (
-        <div className={classes.sendOnline}>
-          <p>Ուղարկում ենք օնլայն</p>
-        </div>
+      {id !== 1 && (
+        <button
+          onClick={isDone ? undoneTaskHandler : doneTaskHandler}
+          className={`${classes.statusButton} ${isDone && classes.statusButton_done}`}
+        >
+          {isDone ? "Հետ բերել" : "Ավարտել"}
+        </button>
       )}
     </div>
   );

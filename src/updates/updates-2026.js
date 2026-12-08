@@ -22,7 +22,20 @@ import themeFrost from "../assets/img/updates/theme-frost.png";
 
 import { listTypes } from "./latest";
 
+// constants
+import ROUTES from "../constants/routes";
+
 const updates = [
+  {
+    version: "1.22.1",
+    list: [
+      [
+        listTypes.text,
+        "Ավելացվել է անհատական աշխատանքների համար նախատեսված էջ",
+      ],
+      [listTypes.link, [ROUTES.TASKS, "Բացել էջը"]],
+    ],
+  },
   {
     version: "1.22.0",
     list: [

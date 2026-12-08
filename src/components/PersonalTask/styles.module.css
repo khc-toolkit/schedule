@@ -5,6 +5,14 @@
   background: var(--bg-contrast);
 }
 
+.rootDone {
+  .title {
+    border: none;
+    padding-bottom: 0;
+    opacity: 0.7;
+  }
+}
+
 .title {
   text-align: center;
   padding: 5px 0 10px;
@@ -43,5 +51,22 @@
 .sendOnline {
   /* background: var(--accent); */
   /* color: var(--text-negative); */
+
   color: #ffd34f;
+}
+
+.statusButton {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 16px;
+
+  border: none;
+  background: var(--primary-shade);
+}
+
+.statusButton_done {
+  background: none;
+  border: 1px solid var(--primary-shade);
 }
