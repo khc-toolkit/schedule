@@ -71,26 +71,9 @@ export default function Storage() {
               <p className={classes.value}>{localStorage.getItem(key)}</p>
             </div>
           ))}
-
-        {isHasUnusedKeys && (
-          <div className={`border ${classes.keyContainer}`}>
-            <p className={classes.unusableData}>
-              Գտնվել է չօգտագործվող տվյալ ({unUseKeys.length})
-            </p>
-          </div>
-        )}
       </div>
 
       <div>
-        {isHasUnusedKeys && (
-          <button
-            onClick={onClearUnusedStorage}
-            className={`border ${classes.deleteButton}`}
-          >
-            <RiDeleteBin6Line /> Ջնջել միայն չօգտագործվող տվյալները
-          </button>
-        )}
-
         <button
           onClick={onClearStorage}
           className={`border ${classes.deleteButton}`}
