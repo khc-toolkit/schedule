@@ -68,5 +68,5 @@
 
 .statusButton_done {
   background: none;
-  border: 1px solid var(--primary-shade);
+  border: 1px solid #808080;
 }
