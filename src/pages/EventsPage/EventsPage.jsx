@@ -3,7 +3,7 @@ import { useState } from "react";
 
 // components
 import EventCard from "../../components/EventCard";
-import DoubleEventChanger from '../../components/DoubleEventChanger';
+import DoubleEventChanger from "../../components/DoubleEventChanger";
 
 // constants
 import events from "../../constants/events";
@@ -18,18 +18,20 @@ export default function EventsPage() {
 
   return (
     <div className={classes.root}>
-      <DoubleEventChanger isWaitingEvent={isWaitingEvent} setIsWaitingEvent={setIsVaitingEvent}/>
-        <div className={classes.events}>
+      <DoubleEventChanger
+        isWaitingEvent={isWaitingEvent}
+        setIsWaitingEvent={setIsVaitingEvent}
+      />
+
+      <div className={classes.events}>
         {eventsList.length === 0 ? (
-          <div className={classes.noEvents}>
-            Միջոցառումներ չկան
-          </div>
+          <div className={classes.noEvents}>Միջոցառումներ չկան</div>
         ) : (
           eventsList.map((eventData, ind) => (
             <EventCard data={eventData} key={ind} />
           ))
         )}
-    </div>
+      </div>
     </div>
   );
 }

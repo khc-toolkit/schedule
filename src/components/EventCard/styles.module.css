@@ -1,9 +1,8 @@
 .root {
   padding: 10px;
   border-radius: 10px;
-
   border: 1px solid var(--light-outline-variant);
-  background: var(--bg-contrast);
+  background: var(--light-surface-bright);
 }
 
 .specialTitle {
@@ -13,17 +12,27 @@
   border-radius: 5px;
   margin-bottom: 10px;
   border: 1px solid var(--light-outline-variant);
-  color: var(--text);
+  color: var(--light-on-surface);
+}
+
+.timer {
+  margin-bottom: 10px;
+  width: fit-content;
+  padding: 5px 8px;
+  border-radius: 100px;
+  background: var(--light-secondary-container);
+  color: var(--light-on-secondary-container);
+}
+
+.startedTimer {
+  background: var(--light-tertiary-container);
+  color: var(--light-on-tertiary-container);
 }
 
 .timeNow {
   display: flex;
   align-items: center;
   gap: 10px;
-}
-
-.timer {
-  margin-bottom: 10px;
 }
 
 .withIcon {
@@ -36,11 +45,12 @@
   font-weight: bold;
   margin-bottom: 8px;
   font-size: 1.1rem;
+  color: var(--light-on-surface);
 }
 
 .place,
 .date {
-  color: var(--text-dim);
+  color: var(--light-on-surface-variant);
 }
 
 .place {

@@ -37,7 +37,9 @@ export default function EventCard({ data }) {
   return (
     <div className={classes.root}>
       {!isPrev && (
-        <div className={`${classes.timer} ${classes.withIcon}`}>
+        <div
+          className={`${classes.timer} ${classes.withIcon} ${isStarted && classes.startedTimer}`}
+        >
           <IoIosTimer />
           {isStarted ? (
             <div className={classes.timeNow}>
