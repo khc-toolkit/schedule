@@ -40,6 +40,16 @@ div.link {
   gap: 10px;
 }
 
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.version {
+  font-size: 16px;
+}
+
 .notReadyMessage {
   display: block;
   font-size: 14px;

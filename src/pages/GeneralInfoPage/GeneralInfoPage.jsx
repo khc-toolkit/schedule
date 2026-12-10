@@ -14,8 +14,12 @@ import NotificationCircle from "../../components/NotificationCircle";
 import useVersion from "../../customHooks/useVersion";
 
 // constants
+import formatVersion from "../../utils/formatVersion";
+
+// constants
 import ROUTES from "../../constants/routes";
 import VERSIONS from "../../constants/versions";
+import updates from "../../updates/latest";
 
 // styles
 import classes from "./styles.module.css";
@@ -74,7 +78,12 @@ export default function GeneralInfoPage() {
             <p>Թարմացումներ</p>
           </div>
           {isShowInfoUpdate && <NotificationCircle />}
-          <RiArrowRightWideFill color="#595E6D" size="1.3rem" />
+          <div className={classes.rightSection}>
+            <p className={classes.version}>
+              {formatVersion(updates.versions[0].version)}
+            </p>
+            <RiArrowRightWideFill color="#595E6D" size="1.3rem" />
+          </div>
         </Link>
       </div>
 

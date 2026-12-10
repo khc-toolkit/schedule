@@ -1,6 +1,9 @@
 // libs
 import React from "react";
 
+// utils
+import formatVersion from "../../utils/formatVersion";
+
 // constants
 import { listTypes } from "../../updates/latest";
 
@@ -11,19 +14,9 @@ import { Link } from "react-router-dom";
 export default function Update({ data }) {
   const { version, list } = data;
 
-  const updateVersion = (version) => {
-    const v = version.split(".");
-    if (v[2] === "0") {
-      v.pop();
-      return v.join(".");
-    }
-
-    return version;
-  };
-
   return (
     <div className={`border ${classes.root}`}>
-      <h2 className={classes.version}>{updateVersion(version)}</h2>
+      <h2 className={classes.version}>{formatVersion(version)}</h2>
 
       <div className={classes.list}>
         {list.map(([type, content], ind) => (
