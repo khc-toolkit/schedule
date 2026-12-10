@@ -8,6 +8,7 @@ import { FaStar } from "react-icons/fa6";
 import { IoSettingsOutline, IoSettingsSharp } from "react-icons/io5";
 import { RiContactsLine } from "react-icons/ri";
 import { RiContactsFill } from "react-icons/ri";
+import { FaLink } from "react-icons/fa6";
 
 // classes
 import Nav from "../classes/Nav.class";
@@ -36,6 +37,7 @@ const NAVIGATION = [
     <RiContactsLine />,
     VERSIONS.GENERAL_INFO,
   ).main(),
+  new Nav(ROUTES.TASKS, <FaLink />).main(),
   new Nav(
     ROUTES.SETTINGS,
     <IoSettingsSharp />,
