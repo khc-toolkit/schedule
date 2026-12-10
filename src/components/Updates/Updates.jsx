@@ -26,7 +26,7 @@ export default function Updates() {
         ))}
 
         {versions.length === 3 && (
-          <button className={`border ${classes.button}`} onClick={loadUpdates}>
+          <button className={`${classes.button}`} onClick={loadUpdates}>
             Տեսնել ավելի հին թարմացումները
           </button>
         )}

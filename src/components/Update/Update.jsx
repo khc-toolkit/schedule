@@ -15,7 +15,7 @@ export default function Update({ data }) {
   const { version, list } = data;
 
   return (
-    <div className={`border ${classes.root}`}>
+    <div className={`${classes.root}`}>
       <h2 className={classes.version}>{formatVersion(version)}</h2>
 
       <div className={classes.list}>
@@ -30,7 +30,7 @@ export default function Update({ data }) {
             )}
 
             {type === listTypes.link && (
-              <Link className={`border ${classes.link}`} to={content[0]}>
+              <Link className={`${classes.link}`} to={content[0]}>
                 {content[1]}
               </Link>
             )}
