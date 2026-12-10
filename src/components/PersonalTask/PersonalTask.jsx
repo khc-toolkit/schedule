@@ -8,6 +8,8 @@ import googleDriveImg from "../../assets/img/google_drive.png";
 import classes from "./styles.module.css";
 
 export default function PersonalTask({ data, doneTask, undoneTask }) {
+  // TODO: use drive and done button icon design using personal_ui.png
+
   const { id, title, link, shouldOnline, isDone } = data;
 
   const doneTaskHandler = () => {

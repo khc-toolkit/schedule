@@ -6,14 +6,18 @@
 .lecturers {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 1px;
+  border: 1px solid var(--light-outline-variant);
+  background: var(--light-outline-variant);
+  overflow: hidden;
+  border-radius: 10px;
 }
 
 .lecturer {
   text-align: center;
   padding: 10px;
-  border-radius: 5px;
-  background: var(--bg-contrast);
+  background: var(--light-surface-bright);
+  color: var(--light-on-surface);
 }
 
 .lecturerName {
@@ -23,5 +27,5 @@
 }
 
 .lecturerTitle {
-  color: var(--text-dim);
+  color: var(--light-on-surface-variant);
 }

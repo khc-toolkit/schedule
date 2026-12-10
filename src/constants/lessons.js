@@ -65,7 +65,7 @@ const lessons = [
     new SingleLesson(
       ITEMS.mathAnalysis,
       "1/405",
-      TEACHERS.A_Shamanyan,
+      TEACHERS.A_Shamamyan,
     ).setLessonTime(1),
     new SingleLesson(
       ITEMS.algoritms,
@@ -75,7 +75,7 @@ const lessons = [
     new SingleLesson(
       ITEMS.mathAnalysis,
       "1/500",
-      TEACHERS.A_Shamanyan,
+      TEACHERS.A_Shamamyan,
     ).setLessonTime(3),
   ],
 
