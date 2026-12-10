@@ -9,7 +9,7 @@
   margin: auto;
   margin-bottom: 10px;
   background: var(--bg-contrast);
-  border: 1px solid var(--border);
+  border: 1px solid var(--light-outline-variant);
 
   h2 {
     text-wrap: balance;

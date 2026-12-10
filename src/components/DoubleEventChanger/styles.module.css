@@ -7,7 +7,7 @@
   margin-bottom: 20px;
   padding: 25px 0;
   /* background: none; */
-  border-color: var(--border);
+  border-color: var(--light-outline-variant);
   position: relative;
 }
 

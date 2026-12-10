@@ -1,41 +1,112 @@
 :root {
-  /* semantic layer */
-  --bg: #131313;
-  --bg-contrast: #333333;
-  --bg-html: #0c140e;
+  /* ==============================
+     COMMON SEMANTIC COLORS
+  ============================== */
 
-  --text: #ffffff;
-  --text-dim: #d8d8d8;
-  --text-negative: #0f0f0f;
+  --success: #248a3d;
+  --on-success: #0a0a0a;
+  --success-container: #e8f7ec;
+  --on-success-container: #145323;
 
-  --accent: #ffb60e;
+  --warning: #b25000;
+  --on-warning: #ffffff;
+  --warning-container: #fff1e5;
+  --on-warning-container: #7a3400;
 
-  --primary: #3d86f5;
-  --primary-shade: #2157a8;
+  --indigo: #5856d6;
+  --on-indigo: #ffffff;
 
-  --secondary: #30c2ae;
-  --secondary-shade: #179685;
+  /* ==============================
+     LIGHT THEME
+  ============================== */
 
-  /* base */
-  --error: #8a3535;
+  /* Primary */
+  --light-primary: #0058bc;
+  --light-on-primary: #ffffff;
+  --light-primary-container: #0070eb;
+  --light-on-primary-container: #fefcff;
 
-  /* button */
-  --button-bg: var(--bg-contrast);
-  --button-bg-disabled: #696969;
+  /* Secondary */
+  --light-secondary: #405e96;
+  --light-on-secondary: #ffffff;
+  --light-secondary-container: #e8f0fe;
+  --light-on-secondary-container: #004493;
 
-  /* surfaces */
-  --surface: #00000080;
-  --border: #4e4e4e;
+  /* Tertiary */
+  --light-tertiary: #9e3d00;
+  --light-on-tertiary: #ffffff;
+  --light-tertiary-container: #ffede7;
+  --light-on-tertiary-container: #7c2e00;
 
-  /* message */
-  --message-color: #e7e7e7;
-  --message-border-color: #f5bf41;
-  --message-bg: linear-gradient(135deg, #0000, 75%, #be922a);
+  /* Error */
+  --light-error: #ba1a1a;
+  --light-on-error: #ffffff;
+  --light-error-container: #ffdad6;
+  --light-on-error-container: #93000a;
 
-  /* lesson */
-  --lesson-timer-color: #1a1a1a;
-  --lesson-timer-bg: #c9c9c9;
+  /* Background */
+  --light-background: #f9f9ff;
+  --light-on-background: #181c23;
 
-  /* notification */
-  --notification-bg: #ff0000;
+  /* Surface */
+  --light-surface: #f9f9ff;
+  --light-surface-dim: #d8d9e5;
+  --light-surface-bright: #ffffff;
+
+  --light-surface-container-lowest: #ffffff;
+  --light-surface-container-low: #f1f3fe;
+  --light-surface-container: #ecedf9;
+  --light-surface-container-high: #e6e8f3;
+  --light-surface-container-highest: #e0e2ed;
+
+  /* On Surface */
+  --light-on-surface: #181c23;
+  --light-surface-variant: #dde2f4;
+  --light-on-surface-variant: #595e6d;
+
+  /* Outline */
+  --light-outline: #717786;
+  --light-outline-variant: #d8dce8;
+
+  /* Inverse */
+  --light-inverse-surface: #2d3039;
+  --light-inverse-on-surface: #eef0fc;
+  --light-inverse-primary: #adc6ff;
 }
+
+/* 
+Dark (34):
+dark.primary: #ADC6FF
+dark.on-primary: #002E69
+dark.primary-container: #4B8EFF
+dark.on-primary-container: #001435
+dark.secondary: #ADC6FF
+dark.on-secondary: #082F65
+dark.secondary-container: #26467D
+dark.on-secondary-container: #98B5F3
+dark.tertiary: #FFB595
+dark.on-tertiary: #571E00
+dark.tertiary-container: #EF6719
+dark.on-tertiary-container: #2B0B00
+dark.error: #FFB4AB
+dark.on-error: #690005
+dark.error-container: #93000A
+dark.on-error-container: #FFDAD6
+dark.background: #10131B
+dark.on-background: #E0E2ED
+dark.surface: #10131B
+dark.surface-dim: #10131B
+dark.surface-bright: #363942
+dark.surface-container-lowest: #0B0E16
+dark.surface-container-low: #181C23
+dark.surface-container: #1C2028
+dark.surface-container-high: #272A32
+dark.surface-container-highest: #31353D
+dark.on-surface: #E0E2ED
+dark.surface-variant: #414755
+dark.on-surface-variant: #C1C6D7
+dark.outline: #8B90A0
+dark.outline-variant: #414755
+dark.inverse-surface: #E0E2ED
+dark.inverse-on-surface: #2D3039
+dark.inverse-primary: #005BC1 */

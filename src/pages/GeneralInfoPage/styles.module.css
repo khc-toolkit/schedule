@@ -1,13 +1,20 @@
 .root {
-}
-
-.root {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 10px;
   max-width: 700px;
   margin: auto;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--light-outline-variant);
+  border: 1px solid var(--light-outline-variant);
 }
 
 .link {
@@ -17,15 +24,14 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 20px 10px;
-  border-radius: 10px;
-  color: var(--text);
-  background: var(--bg-contrast);
+  padding: 15px 15px;
+  background-color: var(--light-surface-bright);
+  color: var(--light-on-surface);
 }
 
 div.link {
-  background: #636363;
-  color: rgb(167, 167, 167);
+  background: var(--light-surface-container-high);
+  color: var(--light-on-surface-variant);
 }
 
 .leftSection {
@@ -37,7 +43,7 @@ div.link {
 .notReadyMessage {
   display: block;
   font-size: 14px;
-  color: var(--text-dim);
+  color: var(--light-on-surface-variant);
 }
 
 .telegram {
@@ -46,13 +52,18 @@ div.link {
   justify-content: center;
   gap: 5px;
   border-radius: 10px;
-  padding: 15px;
+  padding: 10px;
   text-decoration: none;
-  background-color: #0088cc;
-  color: white;
+  background-color: var(--light-primary);
+  color: var(--light-on-primary);
 
   span {
     font-size: 1.1rem;
     transform: translateY(3px);
   }
+}
+
+.tip {
+  text-align: center;
+  color: var(--light-on-surface-variant);
 }

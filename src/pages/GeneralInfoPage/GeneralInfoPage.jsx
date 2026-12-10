@@ -33,57 +33,63 @@ export default function GeneralInfoPage() {
 
   return (
     <div className={classes.root}>
-      <Link
-        className={`border ${classes.link}`}
-        to={ROUTES.TASKS}
-        onClick={setIsShowPersonalTasks}
-      >
-        <div className={classes.leftSection}>
-          <FaLink size="1.8rem" />
-          <p>Անհատականի մատերիալ</p>
-          {isShowPersonalTasksUpdate && <NotificationCircle />}
-        </div>
+      <div className={classes.links}>
+        <Link
+          className={`${classes.link}`}
+          to={ROUTES.TASKS}
+          onClick={setIsShowPersonalTasks}
+        >
+          <div className={classes.leftSection}>
+            <FaLink size="1.8rem" />
+            <p>Անհատականի մատերիալ</p>
+            {isShowPersonalTasksUpdate && <NotificationCircle />}
+          </div>
 
-        <RiArrowRightWideFill color="#afafaf" size="2rem" />
-      </Link>
+          <RiArrowRightWideFill color="#595E6D" size="1.3rem" />
+        </Link>
 
-      <Link className={`border ${classes.link}`} to={ROUTES.LECTURES}>
-        <div className={classes.leftSection}>
-          <LiaChalkboardTeacherSolid size="1.8rem" />
-          <p>Դասախոսներ</p>
-        </div>
-        <RiArrowRightWideFill color="#afafaf" size="2rem" />
-      </Link>
+        <Link className={`${classes.link}`} to={ROUTES.LECTURES}>
+          <div className={classes.leftSection}>
+            <LiaChalkboardTeacherSolid size="1.8rem" />
+            <p>Դասախոսներ</p>
+          </div>
+          <RiArrowRightWideFill color="#595E6D" size="1.3rem" />
+        </Link>
 
-      <Link className={`border ${classes.link}`} to={ROUTES.WEEK_ITEMS_COUNT}>
-        <div className={classes.leftSection}>
-          <LuBookText size="1.8rem" />
-          <p>Շաբաթական դասաժամերի քանակ</p>
-        </div>
-        <RiArrowRightWideFill color="#afafaf" size="2.2rem" />
-      </Link>
+        <Link className={`${classes.link}`} to={ROUTES.WEEK_ITEMS_COUNT}>
+          <div className={classes.leftSection}>
+            <LuBookText size="1.8rem" />
+            <p>Շաբաթական դասաժամերի քանակ</p>
+          </div>
+          <RiArrowRightWideFill color="#595E6D" size="1.5rem" />
+        </Link>
 
-      <Link
-        to={ROUTES.INFO}
-        onClick={updateInfoVersion}
-        className={`border ${classes.link}`}
-      >
-        <div className={classes.leftSection}>
-          <BsInfoCircle size="1.8rem" />
-          <p>Թարմացումներ</p>
-        </div>
-        {isShowInfoUpdate && <NotificationCircle />}
-        <RiArrowRightWideFill color="#afafaf" size="2rem" />
-      </Link>
+        <Link
+          to={ROUTES.INFO}
+          onClick={updateInfoVersion}
+          className={`${classes.link}`}
+        >
+          <div className={classes.leftSection}>
+            <BsInfoCircle size="1.8rem" />
+            <p>Թարմացումներ</p>
+          </div>
+          {isShowInfoUpdate && <NotificationCircle />}
+          <RiArrowRightWideFill color="#595E6D" size="1.3rem" />
+        </Link>
+      </div>
 
       <Link
         to={"https://t.me/+yX4R8wff6PQxOTIy"}
         target="_blank"
-        className={`border ${classes.telegram}`}
+        className={`${classes.telegram}`}
       >
-        <RiTelegram2Fill size="2.3rem" />
+        <RiTelegram2Fill size="1.8rem" />
         <span>Telegram</span>
       </Link>
+
+      <p className={classes.tip}>
+        Միացեք պաշտոնական Telegram ալիքին՝ արագ ծանուցումներ ստանալու համար։
+      </p>
     </div>
   );
 }
