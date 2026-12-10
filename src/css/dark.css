@@ -1,0 +1,132 @@
+:root {
+  /* ==============================
+     COMMON SEMANTIC COLORS
+  ============================== */
+
+  --success: #248a3d;
+  --on-success: #0a0a0a;
+  --success-container: #e8f7ec;
+  --on-success-container: #145323;
+
+  --warning: #b25000;
+  --on-warning: #ffffff;
+  --warning-container: #fff1e5;
+  --on-warning-container: #7a3400;
+
+  --indigo: #5856d6;
+  --on-indigo: #ffffff;
+
+  /* ==============================
+     LIGHT THEME
+  ============================== */
+
+  /* Primary */
+  --light-primary: #0058bc;
+  --light-on-primary: #ffffff;
+  --light-primary-container: #0070eb;
+  --light-on-primary-container: #fefcff;
+
+  /* Secondary */
+  --light-secondary: #405e96;
+  --light-on-secondary: #ffffff;
+  --light-secondary-container: #e8f0fe;
+  --light-on-secondary-container: #004493;
+
+  /* Tertiary */
+  --light-tertiary: #9e3d00;
+  --light-on-tertiary: #ffffff;
+  --light-tertiary-container: #ffede7;
+  --light-on-tertiary-container: #7c2e00;
+
+  /* Error */
+  --light-error: #ba1a1a;
+  --light-on-error: #ffffff;
+  --light-error-container: #ffdad6;
+  --light-on-error-container: #93000a;
+
+  /* Background */
+  --light-background: #f9f9ff;
+  --light-on-background: #181c23;
+
+  /* Surface */
+  --light-surface: #f9f9ff;
+  --light-surface-dim: #d8d9e5;
+  --light-surface-bright: #ffffff;
+
+  --light-surface-container-lowest: #ffffff;
+  --light-surface-container-low: #f1f3fe;
+  --light-surface-container: #ecedf9;
+  --light-surface-container-high: #e6e8f3;
+  --light-surface-container-highest: #e0e2ed;
+
+  /* On Surface */
+  --light-on-surface: #181c23;
+  --light-surface-variant: #dde2f4;
+  --light-on-surface-variant: #595e6d;
+
+  /* Outline */
+  --light-outline: #717786;
+  --light-outline-variant: #d8dce8;
+
+  /* Inverse */
+  --light-inverse-surface: #2d3039;
+  --light-inverse-on-surface: #eef0fc;
+  --light-inverse-primary: #adc6ff;
+
+  /* ==============================
+     DARK THEME
+  ============================== */
+
+  /* Primary */
+  --dark-primary: #adc6ff;
+  --dark-on-primary: #002e69;
+  --dark-primary-container: #4b8eff;
+  --dark-on-primary-container: #001435;
+
+  /* Secondary */
+  --dark-secondary: #adc6ff;
+  --dark-on-secondary: #082f65;
+  --dark-secondary-container: #26467d;
+  --dark-on-secondary-container: #98b5f3;
+
+  /* Tertiary */
+  --dark-tertiary: #ffb595;
+  --dark-on-tertiary: #571e00;
+  --dark-tertiary-container: #ef6719;
+  --dark-on-tertiary-container: #2b0b00;
+
+  /* Error */
+  --dark-error: #ffb4ab;
+  --dark-on-error: #690005;
+  --dark-error-container: #93000a;
+  --dark-on-error-container: #ffdad6;
+
+  /* Background */
+  --dark-background: #10131b;
+  --dark-on-background: #e0e2ed;
+
+  /* Surface */
+  --dark-surface: #10131b;
+  --dark-surface-dim: #10131b;
+  --dark-surface-bright: #363942;
+
+  --dark-surface-container-lowest: #0b0e16;
+  --dark-surface-container-low: #181c23;
+  --dark-surface-container: #1c2028;
+  --dark-surface-container-high: #272a32;
+  --dark-surface-container-highest: #31353d;
+
+  /* On Surface */
+  --dark-on-surface: #e0e2ed;
+  --dark-surface-variant: #414755;
+  --dark-on-surface-variant: #c1c6d7;
+
+  /* Outline */
+  --dark-outline: #8b90a0;
+  --dark-outline-variant: #414755;
+
+  /* Inverse */
+  --dark-inverse-surface: #e0e2ed;
+  --dark-inverse-on-surface: #2d3039;
+  --dark-inverse-primary: #005bc1;
+}
