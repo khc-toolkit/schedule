@@ -20,6 +20,7 @@ import lessonStatuses from "../../constants/lessonStatuses";
 import classes from "./styles.module.css";
 
 export default function Lesson({ data }) {
+  // TODO: update elements position using lesson_ui.png as reference
   const title = data?.title;
   const lecturers = data?.lecturers;
   const room = data?.room;
@@ -89,7 +90,7 @@ export default function Lesson({ data }) {
 
   return (
     <div
-      className={`border ${classes.root} ${status === lessonStatuses.CURRENT && classes.rootCurrent} ${status === lessonStatuses.COMPLETED && classes.rootCompleted}`}
+      className={`${classes.root} ${status === lessonStatuses.CURRENT && classes.rootCurrent} ${status === lessonStatuses.COMPLETED && classes.rootCompleted}`}
     >
       <div className={classes.titleBox}>
         <p className={classes.title}>

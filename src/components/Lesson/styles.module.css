@@ -8,10 +8,11 @@
   padding: 1rem 1.7rem 1rem 1rem;
   border-radius: 10px;
   position: relative;
-  width: max-content;
   min-width: 250px;
   width: 100%;
-  background: var(--bg-contrast);
+  background: var(--light-surface-bright);
+  color: var(--light-on-surface);
+  border: 1px solid var(--light-outline-variant);
 }
 
 .rootCurrent {
@@ -21,9 +22,11 @@
   text-wrap: balance;
   margin-bottom: 10px;
 }
+
 .title {
   font-weight: bold;
   font-size: 18px;
+  color: var(--light-on-surface);
 }
 
 .lecturersBox,
@@ -31,7 +34,7 @@
   display: flex;
   gap: 5px;
   align-items: center;
-  color: var(--text-dim);
+  color: var(--light-on-surface-variant);
 }
 
 .lecturersBox {
@@ -40,11 +43,12 @@
 
 .lecturers,
 .room {
-  color: var(--text-dim);
+  color: var(--light-on-surface-variant);
 }
 
 .lecturers {
 }
+
 .room {
 }
 
@@ -62,7 +66,6 @@
   align-items: center;
   gap: 5px;
 }
-/* .time {} */
 
 .timer {
   display: flex;
@@ -70,16 +73,16 @@
   gap: 5px;
   padding: 5px;
   border-radius: 5px;
-  color: var(--lesson-timer-color);
-  background: var(--lesson-timer-bg);
+  color: var(--light-on-secondary-container);
+  background: var(--light-secondary-container);
 }
 
 .line {
   height: 100%;
   width: 10px;
   position: absolute;
-  right: 0px;
+  right: 0;
   top: 0;
-  border-radius: 0px 100px 100px 0px;
-  background: var(--primary-secondary-gradient);
+  border-radius: 0 100px 100px 0;
+  background: var(--light-primary);
 }
