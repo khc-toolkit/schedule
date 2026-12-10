@@ -5,8 +5,7 @@
   right: 0;
   width: 100%;
   z-index: 100;
-  background: var(--bg-contrast);
-  /* backdrop-filter: blur(20px); */
+  background: var(--light-surface-bright);
   border-top: 1px solid var(--light-outline-variant);
 }
 
@@ -19,4 +18,6 @@
 .menu {
   border: none;
   padding-bottom: 20px;
+  background: transparent;
+  color: var(--light-on-surface);
 }
