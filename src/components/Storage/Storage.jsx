@@ -22,11 +22,13 @@ export default function Storage() {
   const unUseKeys = [];
 
   Object.keys(localStorage).forEach((key) => {
-    if (whiteListKeys.has(key)) {
-      storageKeys.push(key);
-    } else {
-      unUseKeys.push(key);
-    }
+    storageKeys.push(key);
+
+    // if (whiteListKeys.has(key)) {
+    //   storageKeys.push(key);
+    // } else {
+    //   unUseKeys.push(key);
+    // }
   });
 
   storageKeys.sort();
@@ -66,7 +68,7 @@ export default function Storage() {
       <div className={classes.values}>
         {storageKeys.length > 0 &&
           storageKeys.map((key) => (
-            <div key={key} className={`border ${classes.keyContainer}`}>
+            <div key={key} className={`${classes.keyContainer}`}>
               <p className={classes.key}>{key}</p>
               <p className={classes.value}>{localStorage.getItem(key)}</p>
             </div>
@@ -74,12 +76,13 @@ export default function Storage() {
       </div>
 
       <div>
-        <button
-          onClick={onClearStorage}
-          className={`border ${classes.deleteButton}`}
-        >
+        <button onClick={onClearStorage} className={`${classes.deleteButton}`}>
           <RiDeleteBin6Line /> Ջնջել բոլոր տվյալները
         </button>
+
+        <p className={classes.tip}>
+          Այս գործողությունը կջնջի բոլոր պահպանված կարգավորումները
+        </p>
       </div>
     </div>
   );

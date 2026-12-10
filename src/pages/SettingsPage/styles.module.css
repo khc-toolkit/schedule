@@ -7,6 +7,16 @@
   margin: auto;
 }
 
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--light-outline-variant);
+  border: 1px solid var(--light-outline-variant);
+}
+
 .link {
   position: relative;
   font-size: 1.1rem;
@@ -14,10 +24,11 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 20px 10px;
+  padding: 10px 15px;
   border-radius: 10px;
-  color: var(--text);
-  background: var(--bg-contrast);
+  color: var(--light-on-surface);
+  background: var(--light-surface-bright);
+  border: 1px solid var(--light-outline-variant);
 }
 
 .leftSection {

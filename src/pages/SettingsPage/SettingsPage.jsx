@@ -18,15 +18,17 @@ export default function SettingsPage() {
 
   return (
     <div className={classes.root}>
-      {optionsKeys.map((optionKey) => (
-        <SettingsOption
-          optionData={optionsValues[optionKey]}
-          optionKey={optionKey}
-          key={optionKey}
-        />
-      ))}
+      <div className={classes.options}>
+        {optionsKeys.map((optionKey) => (
+          <SettingsOption
+            optionData={optionsValues[optionKey]}
+            optionKey={optionKey}
+            key={optionKey}
+          />
+        ))}
+      </div>
 
-      <Link to={routes.STORAGE} className={`border ${classes.link}`}>
+      <Link to={routes.STORAGE} className={`${classes.link}`}>
         <div className={classes.leftSection}>
           <GrStorage size="1.8rem" />
           <p>Տվյալներ</p>

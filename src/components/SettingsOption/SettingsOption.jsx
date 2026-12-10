@@ -25,20 +25,20 @@ export default function SettingsOption({ optionData }) {
     <button
       disabled={!isActiveOption}
       onClick={toggleDisabledLine}
-      className={`border ${classes.root}`}
+      className={classes.root}
     >
       <p className={classes.optionName}>{name}</p>
 
       {isActiveOption ? (
         <>
           {isActiveLine ? (
-            <FaToggleOn size={50} className={classes.toggleActive} />
+            <FaToggleOn size={40} className={classes.toggleActive} />
           ) : (
-            <FaToggleOn size={50} className={classes.toggle} />
+            <FaToggleOn size={40} className={classes.toggle} />
           )}
         </>
       ) : (
-        <TbLock size={50} />
+        <TbLock size={40} />
       )}
     </button>
   );

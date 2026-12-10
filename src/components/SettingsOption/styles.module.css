@@ -3,22 +3,24 @@
   display: grid;
   grid-template-columns: 1fr auto;
   align-items: center;
-  padding: 20px 10px;
   border: none;
-  background-color: var(--bg-contrast);
+  border-radius: 0;
+  padding: 10px 15px;
+  background: var(--light-surface-bright);
 }
 
 .optionName {
   font-size: 1.1rem;
   text-align: left;
-  color: var(--text);
+  color: var(--light-on-surface);
 }
 
 .toggle {
   rotate: 180deg;
   opacity: 0.8;
+  color: var(--light-on-surface-variant);
 }
 
 .toggleActive {
-  color: var(--accent);
+  color: var(--light-primary);
 }

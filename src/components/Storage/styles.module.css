@@ -9,7 +9,11 @@
 .values {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 1px;
+  border-radius: 10px;
+  background: var(--light-outline-variant);
+  border: 1px solid var(--light-outline-variant);
+  overflow: hidden;
 }
 
 .keyContainer {
@@ -17,9 +21,9 @@
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 10px;
-  border-radius: 5px;
-  background: var(--bg-contrast);
+  padding: 15px;
+  color: var(--light-on-surface);
+  background: var(--light-surface-bright);
 }
 
 .key,
@@ -35,14 +39,9 @@
   text-align: left;
 }
 
-.unusableData {
-  font-weight: bold;
-  color: var(--accent);
-}
-
 .value {
   text-align: right;
-  margin-top: 5px;
+  color: var(--light-on-surface-variant);
 }
 
 .deleteButton {
@@ -53,9 +52,16 @@
   font-weight: bold;
   width: 100%;
   margin-top: 20px;
-  padding: 15px 10px;
-  border-radius: 5px;
+  padding: 15px;
+  border-radius: 10px;
   font-size: 16px;
-  border: none;
-  background: var(--error);
+  color: var(--light-error);
+  background: var(--light-on-error);
+  border-color: var(--light-outline-variant);
+}
+
+.tip {
+  margin-top: 10px;
+  text-align: center;
+  color: var(--light-on-surface-variant);
 }
