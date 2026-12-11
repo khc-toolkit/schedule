@@ -25,13 +25,8 @@
   align-items: center;
   justify-content: space-between;
   padding: 15px 15px;
-  background-color: var(--surface-bright);
+  background: var(--surface-bright);
   color: var(--on-surface);
-}
-
-div.link {
-  background: var(--surface-container-high);
-  color: var(--on-surface-variant);
 }
 
 .leftSection {
@@ -64,8 +59,8 @@ div.link {
   border-radius: 10px;
   padding: 10px;
   text-decoration: none;
-  background-color: var(--primary);
-  color: var(--on-primary);
+  background-color: #0088cc;
+  color: #ffffff;
 
   span {
     font-size: 1.1rem;

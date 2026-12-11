@@ -50,8 +50,8 @@
   --on-background: #ffffff;
 
   /* Surface */
-  --surface: #f9f9ff;
-  --surface-dim: #d8d9e5;
+  --surface: #071b13;
+  --surface-dim: #022413;
   --surface-bright: linear-gradient(#071b13, #022413);
 
   --surface-container-lowest: #ffffff;
