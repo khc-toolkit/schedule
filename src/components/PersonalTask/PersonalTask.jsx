@@ -1,5 +1,6 @@
 // libs
 import { Link } from "react-router-dom";
+import { MdOutlineDone } from "react-icons/md";
 
 // assets
 import googleDriveImg from "../../assets/img/google_drive.png";
@@ -8,16 +9,18 @@ import googleDriveImg from "../../assets/img/google_drive.png";
 import classes from "./styles.module.css";
 
 export default function PersonalTask({ data, doneTask, undoneTask }) {
-  // TODO: use drive and done button icon design using personal_ui.png
-
   const { id, title, link, shouldOnline, isDone } = data;
 
   const doneTaskHandler = () => {
-    doneTask(id);
+    if (window.confirm("Առաջադրանքը կատարվա՞ծ է")) {
+      doneTask(id);
+    }
   };
 
   const undoneTaskHandler = () => {
-    undoneTask(id);
+    if (window.confirm("Նշե՞լ առաջադրանքը որպես չկատարված")) {
+      undoneTask(id);
+    }
   };
 
   return (
@@ -54,6 +57,7 @@ export default function PersonalTask({ data, doneTask, undoneTask }) {
           onClick={isDone ? undoneTaskHandler : doneTaskHandler}
           className={`${classes.statusButton} ${isDone && classes.statusButton_done}`}
         >
+          {!isDone && <MdOutlineDone size={20} />}
           {isDone ? "Հետ բերել" : "Ավարտել"}
         </button>
       )}
