@@ -15,6 +15,7 @@
 
   --indigo: #5856d6;
   --on-indigo: #ffffff;
+  --notification-bg: #ff0000;
 
   /* ==============================
      LIGHT THEME
@@ -23,14 +24,14 @@
   /* Primary */
   --primary: #ebb40a;
   --on-primary: #000000;
-  --primary-container: #0070eb;
-  --on-primary-container: #fefcff;
+  --primary-container: #f8c735;
+  --on-primary-container: #3d3107;
 
   /* Secondary */
-  --secondary: #405e96;
-  --on-secondary: #ffffff;
-  --secondary-container: #e8f0fe;
-  --on-secondary-container: #004493;
+  --secondary: #c99518;
+  --on-secondary: #000000;
+  --secondary-container: #3d310d;
+  --on-secondary-container: #e8ca78;
 
   /* Tertiary */
   --tertiary: #9e3d00;
