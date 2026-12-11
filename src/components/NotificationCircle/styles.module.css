@@ -1,10 +1,9 @@
 .root {
   position: absolute;
-  top: -5px;
-  right: -5px;
+  top: 5px;
+  right: 5px;
   padding: 10px;
   border-radius: 50%;
-  border: 1px solid white;
   background-color: var(--notification-bg);
 }
 
