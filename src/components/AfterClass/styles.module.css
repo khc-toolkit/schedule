@@ -13,7 +13,7 @@
   text-align: center;
   text-wrap: balance;
 
-  background: var(--light-surface-bright);
-  color: var(--light-on-surface);
-  border: 2px solid var(--light-outline-variant);
+  background: var(--surface-bright);
+  color: var(--on-surface);
+  border: 2px solid var(--outline-variant);
 }

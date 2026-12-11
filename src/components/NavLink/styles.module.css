@@ -15,16 +15,16 @@
   -moz-user-select: none;
   -ms-user-select: none;
   border-radius: 0;
-  color: var(--light-on-surface);
+  color: var(--on-surface);
 }
 
 .activeTab {
-  color: var(--light-primary);
+  color: var(--primary);
 }
 
 .title {
   text-align: center;
   font-size: 11px;
   margin-bottom: 5px;
-  color: var(--light-on-surface-variant);
+  color: var(--on-surface-variant);
 }

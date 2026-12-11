@@ -12,7 +12,7 @@
   padding: 20px 10px;
   font-size: 16px;
   border: none;
-  background: var(--light-secondary-container);
-  color: var(--light-on-secondary-container);
+  background: var(--secondary-container);
+  color: var(--on-secondary-container);
   font-weight: bold;
 }

@@ -8,9 +8,9 @@
   height: 200px;
   gap: 20px;
 
-  background: var(--light-surface-bright);
-  color: var(--light-on-surface);
-  border: 2px solid var(--light-outline-variant);
+  background: var(--surface-bright);
+  color: var(--on-surface);
+  border: 2px solid var(--outline-variant);
 }
 
 .title {

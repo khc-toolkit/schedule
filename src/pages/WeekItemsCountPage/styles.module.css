@@ -9,8 +9,8 @@
   gap: 1px;
   border-radius: 10px;
   overflow: hidden;
-  background: var(--light-outline-variant);
-  border: 1px solid var(--light-outline-variant);
+  background: var(--outline-variant);
+  border: 1px solid var(--outline-variant);
 }
 
 .item {
@@ -19,13 +19,13 @@
   gap: 10px;
   justify-content: space-between;
   align-items: flex-end;
-  background: var(--light-surface-bright);
-  color: var(--light-on-surface);
+  background: var(--surface-bright);
+  color: var(--on-surface);
 }
 
 .itemName {
 }
 
 .itemCount {
-  color: var(--light-on-surface-variant);
+  color: var(--on-surface-variant);
 }

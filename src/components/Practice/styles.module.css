@@ -1,7 +1,7 @@
 .root {
   padding: 15px;
   border-radius: 10px;
-  border: 1px solid var(--light-outline-variant);
+  border: 1px solid var(--outline-variant);
   background-color: var(--bg-contrast);
 }
 
@@ -14,7 +14,7 @@
   align-items: center;
   justify-content: center;
   padding: 10px;
-  border-bottom: 1px solid var(--light-outline-variant);
+  border-bottom: 1px solid var(--outline-variant);
 }
 
 .room {

@@ -7,21 +7,21 @@
   border: none;
   border-radius: 0;
   padding: 10px 15px;
-  background: var(--light-surface-bright);
+  background: var(--surface-bright);
 }
 
 .optionName {
   font-size: 1.1rem;
   text-align: left;
-  color: var(--light-on-surface);
+  color: var(--on-surface);
 }
 
 .toggle {
   rotate: 180deg;
   opacity: 0.8;
-  color: var(--light-on-surface-variant);
+  color: var(--on-surface-variant);
 }
 
 .toggleActive {
-  color: var(--light-primary);
+  color: var(--primary);
 }

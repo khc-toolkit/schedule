@@ -14,14 +14,14 @@
 .button {
   padding: 15px 0;
   margin: 10px 0;
-  border-color: var(--light-outline-variant);
-  background: var(--light-surface-bright);
-  color: var(--light-on-surface);
+  border-color: var(--outline-variant);
+  background: var(--surface-bright);
+  color: var(--on-surface);
 }
 
 .buttonActive {
-  box-shadow: inset 0 4px 0 var(--light-primary);
-  border-color: var(--light-primary);
+  box-shadow: inset 0 4px 0 var(--primary);
+  border-color: var(--primary);
 }
 
 .practices {
@@ -35,7 +35,7 @@
   text-align: center;
   padding: 15px 10px;
   border-radius: 10px;
-  border: 1px solid var(--light-outline-variant);
-  background-color: var(--light-surface-bright);
-  color: var(--light-on-surface-variant);
+  border: 1px solid var(--outline-variant);
+  background-color: var(--surface-bright);
+  color: var(--on-surface-variant);
 }

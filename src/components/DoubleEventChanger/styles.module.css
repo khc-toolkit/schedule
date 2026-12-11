@@ -11,14 +11,14 @@
   margin: auto;
   height: 45px;
   padding: 25px 0;
-  border-color: var(--light-outline-variant);
-  background: var(--light-surface-bright);
+  border-color: var(--outline-variant);
+  background: var(--surface-bright);
 }
 
 .statusText {
   font-weight: bold;
   font-size: 21px;
-  color: var(--light-on-surface);
+  color: var(--on-surface);
 }
 
 .statusBox {
@@ -36,9 +36,9 @@
 .point {
   padding: 5px;
   border-radius: 50%;
-  background-color: var(--light-outline);
+  background-color: var(--outline);
 }
 
 .pointActive {
-  background-color: var(--light-primary);
+  background-color: var(--primary);
 }

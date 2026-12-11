@@ -1,8 +1,8 @@
 .root {
   padding: 10px;
   border-radius: 10px;
-  border: 1px solid var(--light-outline-variant);
-  background: var(--light-surface-bright);
+  border: 1px solid var(--outline-variant);
+  background: var(--surface-bright);
 }
 
 .specialTitle {
@@ -11,8 +11,8 @@
   padding: 10px 15px;
   border-radius: 5px;
   margin-bottom: 10px;
-  border: 1px solid var(--light-outline-variant);
-  color: var(--light-on-surface);
+  border: 1px solid var(--outline-variant);
+  color: var(--on-surface);
 }
 
 .timer {
@@ -20,13 +20,13 @@
   width: fit-content;
   padding: 5px 8px;
   border-radius: 100px;
-  background: var(--light-secondary-container);
-  color: var(--light-on-secondary-container);
+  background: var(--secondary-container);
+  color: var(--on-secondary-container);
 }
 
 .startedTimer {
-  background: var(--light-tertiary-container);
-  color: var(--light-on-tertiary-container);
+  background: var(--tertiary-container);
+  color: var(--on-tertiary-container);
 }
 
 .timeNow {
@@ -45,12 +45,12 @@
   font-weight: bold;
   margin-bottom: 8px;
   font-size: 1.05rem;
-  color: var(--light-on-surface);
+  color: var(--on-surface);
 }
 
 .place,
 .date {
-  color: var(--light-on-surface-variant);
+  color: var(--on-surface-variant);
 }
 
 .place {

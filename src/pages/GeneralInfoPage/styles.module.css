@@ -13,8 +13,8 @@
   gap: 1px;
   border-radius: 10px;
   overflow: hidden;
-  background: var(--light-outline-variant);
-  border: 1px solid var(--light-outline-variant);
+  background: var(--outline-variant);
+  border: 1px solid var(--outline-variant);
 }
 
 .link {
@@ -25,13 +25,13 @@
   align-items: center;
   justify-content: space-between;
   padding: 15px 15px;
-  background-color: var(--light-surface-bright);
-  color: var(--light-on-surface);
+  background-color: var(--surface-bright);
+  color: var(--on-surface);
 }
 
 div.link {
-  background: var(--light-surface-container-high);
-  color: var(--light-on-surface-variant);
+  background: var(--surface-container-high);
+  color: var(--on-surface-variant);
 }
 
 .leftSection {
@@ -53,7 +53,7 @@ div.link {
 .notReadyMessage {
   display: block;
   font-size: 14px;
-  color: var(--light-on-surface-variant);
+  color: var(--on-surface-variant);
 }
 
 .telegram {
@@ -64,8 +64,8 @@ div.link {
   border-radius: 10px;
   padding: 10px;
   text-decoration: none;
-  background-color: var(--light-primary);
-  color: var(--light-on-primary);
+  background-color: var(--primary);
+  color: var(--on-primary);
 
   span {
     font-size: 1.1rem;
@@ -75,5 +75,5 @@ div.link {
 
 .tip {
   text-align: center;
-  color: var(--light-on-surface-variant);
+  color: var(--on-surface-variant);
 }

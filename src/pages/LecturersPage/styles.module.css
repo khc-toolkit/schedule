@@ -7,8 +7,8 @@
   display: flex;
   flex-direction: column;
   gap: 1px;
-  border: 1px solid var(--light-outline-variant);
-  background: var(--light-outline-variant);
+  border: 1px solid var(--outline-variant);
+  background: var(--outline-variant);
   overflow: hidden;
   border-radius: 10px;
 }
@@ -16,8 +16,8 @@
 .lecturer {
   text-align: center;
   padding: 10px;
-  background: var(--light-surface-bright);
-  color: var(--light-on-surface);
+  background: var(--surface-bright);
+  color: var(--on-surface);
 }
 
 .lecturerName {
@@ -27,5 +27,5 @@
 }
 
 .lecturerTitle {
-  color: var(--light-on-surface-variant);
+  color: var(--on-surface-variant);
 }

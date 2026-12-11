@@ -10,9 +10,9 @@
   align-items: center;
   z-index: 100;
   overflow: hidden;
-  background: var(--light-surface-bright);
+  background: var(--surface-bright);
   /* backdrop-filter: blur(20px); */
-  border-bottom: 1px solid var(--light-outline-variant);
+  border-bottom: 1px solid var(--outline-variant);
 }
 
 .headerText {

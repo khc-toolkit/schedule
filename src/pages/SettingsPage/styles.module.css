@@ -13,8 +13,8 @@
   gap: 1px;
   border-radius: 10px;
   overflow: hidden;
-  background: var(--light-outline-variant);
-  border: 1px solid var(--light-outline-variant);
+  background: var(--outline-variant);
+  border: 1px solid var(--outline-variant);
 }
 
 .link {
@@ -26,9 +26,9 @@
   justify-content: space-between;
   padding: 10px 15px;
   border-radius: 10px;
-  color: var(--light-on-surface);
-  background: var(--light-surface-bright);
-  border: 1px solid var(--light-outline-variant);
+  color: var(--on-surface);
+  background: var(--surface-bright);
+  border: 1px solid var(--outline-variant);
 }
 
 .leftSection {

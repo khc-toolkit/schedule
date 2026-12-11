@@ -21,55 +21,55 @@
   ============================== */
 
   /* Primary */
-  --light-primary: #0058bc;
-  --light-on-primary: #ffffff;
-  --light-primary-container: #0070eb;
-  --light-on-primary-container: #fefcff;
+  --primary: #0058bc;
+  --on-primary: #ffffff;
+  --primary-container: #0070eb;
+  --on-primary-container: #fefcff;
 
   /* Secondary */
-  --light-secondary: #405e96;
-  --light-on-secondary: #ffffff;
-  --light-secondary-container: #e8f0fe;
-  --light-on-secondary-container: #004493;
+  --secondary: #405e96;
+  --on-secondary: #ffffff;
+  --secondary-container: #e8f0fe;
+  --on-secondary-container: #004493;
 
   /* Tertiary */
-  --light-tertiary: #9e3d00;
-  --light-on-tertiary: #ffffff;
-  --light-tertiary-container: #ffede7;
-  --light-on-tertiary-container: #7c2e00;
+  --tertiary: #9e3d00;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #ffede7;
+  --on-tertiary-container: #7c2e00;
 
   /* Error */
-  --light-error: #ba1a1a;
-  --light-on-error: #ffffff;
-  --light-error-container: #ffdad6;
-  --light-on-error-container: #93000a;
+  --error: #ba1a1a;
+  --on-error: #ffffff;
+  --error-container: #ffdad6;
+  --on-error-container: #93000a;
 
   /* Background */
-  --light-background: #f9f9ff;
-  --light-on-background: #181c23;
+  --background: #f9f9ff;
+  --on-background: #181c23;
 
   /* Surface */
-  --light-surface: #f9f9ff;
-  --light-surface-dim: #d8d9e5;
-  --light-surface-bright: #ffffff;
+  --surface: #f9f9ff;
+  --surface-dim: #d8d9e5;
+  --surface-bright: #ffffff;
 
-  --light-surface-container-lowest: #ffffff;
-  --light-surface-container-low: #f1f3fe;
-  --light-surface-container: #ecedf9;
-  --light-surface-container-high: #e6e8f3;
-  --light-surface-container-highest: #e0e2ed;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f1f3fe;
+  --surface-container: #ecedf9;
+  --surface-container-high: #e6e8f3;
+  --surface-container-highest: #e0e2ed;
 
   /* On Surface */
-  --light-on-surface: #181c23;
-  --light-surface-variant: #dde2f4;
-  --light-on-surface-variant: #595e6d;
+  --on-surface: #181c23;
+  --surface-variant: #dde2f4;
+  --on-surface-variant: #595e6d;
 
   /* Outline */
-  --light-outline: #717786;
-  --light-outline-variant: #d8dce8;
+  --outline: #717786;
+  --outline-variant: #d8dce8;
 
   /* Inverse */
-  --light-inverse-surface: #2d3039;
-  --light-inverse-on-surface: #eef0fc;
-  --light-inverse-primary: #adc6ff;
+  --inverse-surface: #2d3039;
+  --inverse-on-surface: #eef0fc;
+  --inverse-primary: #adc6ff;
 }
