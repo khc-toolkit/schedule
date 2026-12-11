@@ -55,9 +55,9 @@
   padding: 15px;
   border-radius: 10px;
   font-size: 16px;
-  color: var(--error);
-  background: var(--on-error);
-  border-color: var(--outline-variant);
+  border: none;
+  color: var(--on-error-container);
+  background: var(--error-container);
 }
 
 .tip {
