@@ -65,9 +65,10 @@
   justify-content: center;
   align-items: center;
   gap: 5px;
+  width: fit-content;
+  margin: auto;
   margin-top: 20px;
-  width: 100%;
-  padding: 15px;
+  padding: 10px 20px;
   border-radius: 10px;
   font-size: 16px;
   background: var(--primary);
@@ -77,6 +78,7 @@
 .statusButton_done {
   padding: 5px 8px;
   width: fit-content;
+  height: fit-content;
   margin-top: 0;
   background: var(--surface-dim);
   border: 1px solid var(--outline-variant);
