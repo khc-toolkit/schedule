@@ -43,7 +43,7 @@ export default function EventCard({ data }) {
           <IoIosTimer />
           {isStarted ? (
             <div className={classes.timeNow}>
-              <p>ՀԻՄԱ</p>
+              <p>Հիմա</p>
               {availableBefore && (
                 <p>( կտևի ևս {timeFormat(availableBefore)} )</p>
               )}
