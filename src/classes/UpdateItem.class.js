@@ -5,8 +5,7 @@ export default class UpdateItem {
     link: "link",
   };
 
-  constructor(version) {
-    this.version = version;
+  constructor() {
     this.list = [];
   }
 

@@ -1,0 +1,100 @@
+.root {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1001;
+  width: 100%;
+  height: 100dvh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: rootAnim 1s forwards;
+}
+
+@keyframes rootAnim {
+  100% {
+    backdrop-filter: blur(5px);
+    background-color: #0008;
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 90%;
+  max-height: 70dvh;
+  overflow: auto;
+  animation: containerAnim 1s forwards;
+}
+
+@keyframes containerAnim {
+  0% {
+    translate: 0 20px;
+    opacity: 0;
+  }
+}
+
+.updateTitle {
+  text-align: center;
+  font-size: 1.8rem;
+  color: var(--inverse-on-surface);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 70dvh;
+  overflow: auto;
+  padding: 20px;
+  border-radius: 20px;
+  color: var(--on-surface);
+  background: var(--surface-bright);
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+}
+
+.updates {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.text {
+}
+
+.link {
+  padding: 5px 15px;
+  width: fit-content;
+  border-radius: 10px;
+  text-decoration: none;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+
+.img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.closeButton {
+  width: fit-content;
+  font-size: 16px;
+  padding: 10px 20px;
+  border: none;
+  background: var(--primary);
+  color: var(--on-primary);
+}

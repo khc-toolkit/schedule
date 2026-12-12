@@ -4,6 +4,7 @@ import { useState } from "react";
 // components
 import EventCard from "../../components/EventCard";
 import DoubleEventChanger from "../../components/DoubleEventChanger";
+import EmptyMessage from "../../components/EmptyMessage";
 
 // constants
 import events from "../../constants/events";
@@ -25,7 +26,7 @@ export default function EventsPage() {
 
       <div className={classes.events}>
         {eventsList.length === 0 ? (
-          <div className={classes.noEvents}>Միջոցառումներ չկան</div>
+          <EmptyMessage text={"Միջոցառումներ չկան"}/>
         ) : (
           eventsList.map((eventData, ind) => (
             <EventCard data={eventData} key={ind} />

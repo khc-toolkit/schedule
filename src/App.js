@@ -1,6 +1,5 @@
 // libs
 import { Routes, Route, Navigate } from "react-router-dom";
-import { lazy, Suspense } from "react";
 
 // pages
 import HomePage from "./pages/HomePage";
@@ -24,8 +23,6 @@ import { defaultRoute } from "./constants/routes";
 
 // general styles
 import "./app.css";
-
-const InfoPage = lazy(() => import("./pages/InfoPage"));
 
 function App() {
   const { isSpecialThemeActive, isNewYear } = useSpecialTheme();
@@ -51,28 +48,6 @@ function App() {
           <Route path={routes.EVENTS} element={<EventsPage />} />
           <Route path={routes.SETTINGS} element={<SettingsPage />} />
           <Route path={routes.STORAGE} element={<StoragePage />} />
-          <Route
-            path={routes.INFO}
-            element={
-              <Suspense
-                fallback={
-                  <div
-                    className="border"
-                    style={{
-                      padding: "20px 0",
-                      textAlign: "center",
-                      background: "var(--bg-contrast)",
-                      borderRadius: 10,
-                    }}
-                  >
-                    Բեռնում․․
-                  </div>
-                }
-              >
-                <InfoPage />
-              </Suspense>
-            }
-          />
           <Route path={routes.GENERAL_INFO} element={<GeneralInfoPage />} />
           <Route path={routes.LECTURES} element={<LecturersPage />} />
           <Route

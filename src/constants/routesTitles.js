@@ -9,7 +9,7 @@ const routeTitles = {
   [routes.SETTINGS]: "Կարգավորումներ",
   [routes.STORAGE]: "Տվյալներ",
   [routes.INFO]: "Թարմացումներ",
-  [routes.GENERAL_INFO]: "Ընդհանուր ինֆո",
+  [routes.GENERAL_INFO]: "Ընդհանուր",
   [routes.LECTURES]: "Դասախոսներ",
   [routes.WEEK_ITEMS_COUNT]: "Դասերի քանակ",
   [routes.TASKS]: "Անհատականներ",

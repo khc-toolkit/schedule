@@ -1,6 +1,6 @@
 const fs = require("fs");
 
-const updateFilePath = "src/updates/latest.js";
+const updateFilePath = "src/constants/new.js";
 let content = fs.readFileSync(updateFilePath, "utf-8");
 const date = new Date();
 content = content.replace(

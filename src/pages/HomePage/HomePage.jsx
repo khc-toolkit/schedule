@@ -7,12 +7,14 @@ import Header from "../../components/Header";
 import Snowfall from "../../components/Snowfall";
 import Navigation from "../../components/Navigation";
 import SideNavigation from "../../components/SideNavigation";
+import WhatsNew from "../../components/WhatsNew";
 
 // hooks
 import useSettingsOption from "../../customHooks/useSettingsOption";
 import useSpecialTheme from "../../customHooks/useSpecialTheme";
+import useWhatsNew from "../../customHooks/useWhatsNew";
 
-// config
+// constants
 import SETTINGS from "../../constants/settings";
 
 // styles
@@ -24,6 +26,7 @@ export default function HomePage() {
   const [isHideSnowFall] = useSettingsOption(optionsValues.new_year_snowfall);
   const [isOpenSideMenu, setIsOpenSideMenu] = useState(false);
   const { isNewYear } = useSpecialTheme();
+  const { isShowWhatsNew, updateWhatsNew } = useWhatsNew();
 
   return (
     <div className={classes.root}>
@@ -41,6 +44,8 @@ export default function HomePage() {
         isOpenSideMenu={isOpenSideMenu}
         setIsOpenSideMenu={setIsOpenSideMenu}
       />
+
+      {isShowWhatsNew && <WhatsNew updateWhatsNew={updateWhatsNew} />}
     </div>
   );
 }
