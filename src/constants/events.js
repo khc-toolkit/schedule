@@ -6,13 +6,15 @@ const allEvents = [
     "Անհատական առաջադրանք հանձնելու օրեր",
     "Դեկանատ",
     "2026-12-07T00:00:00+04:00",
-  ).setAvailableBefore("2026-12-15T00:00:00+04:00"),
+    "2026-12-15T17:30:00+04:00",
+  ),
 
   new Event(
     "Քննություններ",
     null,
     "2026-12-22T00:00:00+04:00",
-  ).setAvailableBefore("2027-01-24T00:00:00+04:00"),
+    "2027-01-24T00:00:00+04:00",
+  ),
 ];
 
 allEvents.sort(
@@ -24,16 +26,15 @@ const featureEvents = [];
 
 for (let i = 0; i < allEvents.length; ++i) {
   const event = allEvents[i];
-  const { date, duration } = event;
+  const { date } = event;
 
   if (!date) {
     featureEvents.push(event);
     continue;
   }
 
-  const eDate = new Date(date);
-  eDate.setHours(eDate.getHours() + duration);
-  const nDate = new Date();
+  const eDate = new Date(event.availableBefore || date).getTime();
+  const nDate = Date.now();
 
   if (eDate - nDate < 0) {
     prevEvents.push(event.setIsPrev());

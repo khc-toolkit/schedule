@@ -5,7 +5,6 @@ import { Provider } from "react-redux";
 
 // components
 import App from "./App";
-import AllComponentsPreview from "./components/AllComponentsPreview";
 
 // store
 import store from "./store/store";
@@ -18,9 +17,3 @@ root.render(
     </Provider>
   </HashRouter>,
 );
-
-// root.render(
-//   <Provider store={store}>
-//     <AllComponentsPreview />
-//   </Provider>,
-// );

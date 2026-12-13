@@ -11,25 +11,15 @@ import timeFormat from "../../utils/timeFormat";
 import classes from "./styles.module.css";
 
 export default function EventCard({ data }) {
-  const {
-    title,
-    place,
-    date,
-    duration,
-    isPrev,
-    isExam,
-    isDiploma,
-    availableBefore,
-  } = data;
+  const { title, place, date, isPrev, isExam, isDiploma, availableBefore } =
+    data;
 
-  const dateWithoutDuration = new Date(date);
-  const dateWithDuration = new Date(date);
-  dateWithDuration.setHours(dateWithDuration.getHours() + duration);
-
+  const dateStarted = new Date(date);
+  const dateEnded = new Date(availableBefore);
   const currentDate = new Date();
 
-  const isStarted = currentDate - dateWithoutDuration > 0;
-  const isFinished = currentDate - dateWithDuration > 0;
+  const isStarted = currentDate - dateStarted > 0;
+  const isFinished = currentDate - dateEnded > 0;
   const isFinishedAndNotPrev = isStarted && isFinished && !isPrev;
 
   if (isFinishedAndNotPrev) return;
