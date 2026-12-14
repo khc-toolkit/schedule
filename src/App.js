@@ -12,7 +12,6 @@ import StoragePage from "./pages/StoragePage";
 import GeneralInfoPage from "./pages/GeneralInfoPage";
 import LecturersPage from "./pages/LecturersPage";
 import WeekItemsCountPage from "./pages/WeekItemsCountPage";
-import TasksPage from "./pages/TasksPage";
 
 // hooks
 import useSpecialTheme from "./customHooks/useSpecialTheme";
@@ -54,7 +53,6 @@ function App() {
             path={routes.WEEK_ITEMS_COUNT}
             element={<WeekItemsCountPage />}
           />
-          <Route path={routes.TASKS} element={<TasksPage />} />
         </Route>
       </Routes>
     </div>

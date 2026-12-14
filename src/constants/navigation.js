@@ -32,7 +32,7 @@ const NAVIGATION = [
     <RiContactsLine />,
     VERSIONS.GENERAL_INFO,
   ).main(),
-  new Nav(ROUTES.TASKS, <FaLink />).main(),
+  // new Nav(ROUTES.TASKS, <FaLink />).main(),
   new Nav(
     ROUTES.SETTINGS,
     <IoSettingsSharp />,
