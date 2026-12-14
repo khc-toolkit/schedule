@@ -26,7 +26,7 @@ export default function EventsPage() {
 
       <div className={classes.events}>
         {eventsList.length === 0 ? (
-          <EmptyMessage text={"Միջոցառումներ չկան"}/>
+          <EmptyMessage text={"Միջոցառումներ չկան"} />
         ) : (
           eventsList.map((eventData, ind) => (
             <EventCard data={eventData} key={ind} />

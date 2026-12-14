@@ -15,7 +15,11 @@ const months = [
   "Դեկ",
 ];
 
-export default function dateFormat(inputDate, isShowTime = false) {
+export default function dateFormat(
+  inputDate,
+  isShowTime = false,
+  isShowYear = true,
+) {
   const date = new Date(inputDate);
 
   const year = date.getFullYear();
@@ -27,11 +31,11 @@ export default function dateFormat(inputDate, isShowTime = false) {
 
   let result = `${day} ${months[month]}`;
 
-  if (year !== new Date().getFullYear()) {
+  if (year !== new Date().getFullYear() && isShowYear) {
     result += ` ${year}`;
   }
 
-  if (!inputDate?.includes("00:00") || isShowTime) {
+  if (!inputDate?.includes("00:00:00") || isShowTime) {
     result += ` ${format(hours)}:${format(minutes)}`;
   }
 

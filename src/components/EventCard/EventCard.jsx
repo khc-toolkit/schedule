@@ -2,6 +2,7 @@
 import { MdToday } from "react-icons/md";
 import { MdPlace } from "react-icons/md";
 import { IoIosTimer } from "react-icons/io";
+import { MdOutlineKeyboardDoubleArrowRight } from "react-icons/md";
 
 // utils
 import dateFormat from "../../utils/dateFormat";
@@ -26,26 +27,31 @@ export default function EventCard({ data }) {
 
   return (
     <div className={classes.root}>
-      {!isPrev && (
-        <div
-          className={`${classes.timer} ${classes.withIcon} ${isStarted && classes.startedTimer}`}
-        >
-          <IoIosTimer />
-          {isStarted ? (
-            <div className={classes.timeNow}>
-              <p>Հիմա</p>
-              {availableBefore && (
-                <p>( կտևի ևս {timeFormat(availableBefore)} )</p>
-              )}
-            </div>
-          ) : (
-            <p>Մնաց {timeFormat(date)}</p>
-          )}
-        </div>
-      )}
+      <div className={classes.tips}>
+        {!isPrev && (
+          <div
+            className={`${classes.tip} ${classes.tipTimer} ${isStarted && classes.startedTimer}`}
+          >
+            <IoIosTimer />
+            {isStarted ? (
+              <div className={classes.timeNow}>
+                <p>Հիմա</p>
+                {availableBefore && (
+                  <p>( կտևի ևս {timeFormat(availableBefore)} )</p>
+                )}
+              </div>
+            ) : (
+              <p>Մնաց {timeFormat(date)}</p>
+            )}
+          </div>
+        )}
 
-      {isExam && <p className={classes.specialTitle}>Քննություն</p>}
-      {isDiploma && <p className={classes.specialTitle}>Դիպլոմային</p>}
+        {isExam && (
+          <p className={`${classes.tip} ${classes.tipExam}`}>Քննություն</p>
+        )}
+
+        {isDiploma && <p className={classes.tip}>Դիպլոմային</p>}
+      </div>
 
       <p className={classes.title}>{title}</p>
 
@@ -60,16 +66,18 @@ export default function EventCard({ data }) {
         {date && (
           <div className={`${classes.date} ${classes.withIcon}`}>
             <MdToday />
-            <p>{dateFormat(date)}</p>
+            <p>{dateFormat(date, false, false)}</p>
           </div>
         )}
 
         {availableBefore && (
           <>
-            <p>-</p>
+            <MdOutlineKeyboardDoubleArrowRight />
             <div className={`${classes.date} ${classes.withIcon}`}>
               <MdToday />
-              <p>{availableBefore && dateFormat(availableBefore)}</p>
+              <p>
+                {availableBefore && dateFormat(availableBefore, false, false)}
+              </p>
             </div>
           </>
         )}

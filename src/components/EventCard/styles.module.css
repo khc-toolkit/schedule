@@ -15,13 +15,34 @@
   color: var(--on-surface);
 }
 
-.timer {
+.tips {
+  gap: 5px;
+  display: flex;
+  flex-wrap: wrap;
   margin-bottom: 10px;
+}
+
+.tip {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: fit-content;
+  height: fit-content;
+  padding: 5px 8px;
+  border-radius: 100px;
+}
+
+.tipTimer {
   width: fit-content;
   padding: 5px 8px;
   border-radius: 100px;
   background: var(--secondary-container);
   color: var(--on-secondary-container);
+}
+
+.tipExam {
+  background: var(--indigo);
+  color: var(--on-indigo);
 }
 
 .startedTimer {
@@ -36,12 +57,6 @@
   font-size: 15px;
 }
 
-.withIcon {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-
 .title {
   font-weight: bold;
   margin-bottom: 8px;
@@ -51,6 +66,9 @@
 
 .place,
 .date {
+  display: flex;
+  align-items: center;
+  gap: 5px;
   color: var(--on-surface-variant);
 }
 
@@ -61,7 +79,9 @@
 .dates {
   display: flex;
   align-items: center;
-  gap: 10px;
+  justify-content: space-between;
+  gap: 4px;
+  color: var(--on-surface-variant);
 }
 
 /* .date {} */
