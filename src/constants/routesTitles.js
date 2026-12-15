@@ -12,7 +12,7 @@ const routeTitles = {
   [routes.GENERAL_INFO]: "Ընդհանուր",
   [routes.LECTURES]: "Դասախոսներ",
   [routes.WEEK_ITEMS_COUNT]: "Դասերի քանակ",
-  [routes.TASKS]: "Անհատականներ",
+  // [routes.TASKS]: "Անհատականներ",
 };
 
 export default routeTitles;
