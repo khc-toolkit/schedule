@@ -17,12 +17,16 @@ export default function EventsPage() {
 
   const eventsList = isWaitingEvent ? events.featureEvents : events.prevEvents;
 
+  const isHasPrevEvents = events.prevEvents.length > 0;
+
   return (
     <div className={classes.root}>
-      <DoubleEventChanger
-        isWaitingEvent={isWaitingEvent}
-        setIsWaitingEvent={setIsVaitingEvent}
-      />
+      {isHasPrevEvents && (
+        <DoubleEventChanger
+          isWaitingEvent={isWaitingEvent}
+          setIsWaitingEvent={setIsVaitingEvent}
+        />
+      )}
 
       <div className={classes.events}>
         {eventsList.length === 0 ? (
