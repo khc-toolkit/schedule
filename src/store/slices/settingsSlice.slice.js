@@ -22,13 +22,11 @@ const settingsSlice = createSlice({
 
 export default settingsSlice.reducer;
 
-export const { 
-  updateOption,
-} = settingsSlice.actions;
+export const { updateOption } = settingsSlice.actions;
 
 function initOptionsState() {
   const options = {};
-  
+
   for (const optionKey in SETTINGS.optionsValues) {
     const optionData = SETTINGS.optionsValues[optionKey];
     const { key, defaultValue } = optionData;

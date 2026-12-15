@@ -1,5 +1,23 @@
 :root:has(.dark) {
   /* ==============================
+     COMMON SEMANTIC COLORS
+  ============================== */
+
+  --success: #248a3d;
+  --on-success: #0a0a0a;
+  --success-container: #e8f7ec;
+  --on-success-container: #145323;
+
+  --warning: #b25000;
+  --on-warning: #ffffff;
+  --warning-container: #fff1e5;
+  --on-warning-container: #7a3400;
+
+  --indigo: #5856d6;
+  --on-indigo: #ffffff;
+  --notification-bg: #ff0000;
+
+  /* ==============================
      DARK THEME
   ============================== */
 
