@@ -31,7 +31,7 @@
   --secondary: #adc6ff;
   --on-secondary: #082f65;
   --secondary-container: #26467d;
-  --on-secondary-container: #98b5f3;
+  --on-secondary-container: #d9e5ff;
 
   /* Tertiary */
   --tertiary: #ffb595;
@@ -61,9 +61,9 @@
   --surface-container-highest: #31353d;
 
   /* On Surface */
-  --on-surface: #e0e2ed;
+  --on-surface: #ffffff;
   --surface-variant: #414755;
-  --on-surface-variant: #c1c6d7;
+  --on-surface-variant: #e0e2ed;
 
   /* Outline */
   --outline: #8b90a0;
@@ -71,6 +71,6 @@
 
   /* Inverse */
   --inverse-surface: #e0e2ed;
-  --inverse-on-surface: #2d3039;
+  --inverse-on-surface: #ffffff;
   --inverse-primary: #005bc1;
 }
