@@ -16,6 +16,7 @@ import TasksPage from "./pages/TasksPage";
 
 // hooks
 import useSpecialTheme from "./customHooks/useSpecialTheme";
+import useTheme from "./customHooks/useTheme";
 
 // constants
 import routes from "./constants/routes";
@@ -26,6 +27,7 @@ import "./app.css";
 
 function App() {
   const { isSpecialThemeActive, isNewYear } = useSpecialTheme();
+  const { isLightTheme, isDarkTheme } = useTheme();
   let specialThemeClassName = "";
 
   if (isSpecialThemeActive) {
@@ -33,7 +35,13 @@ function App() {
       specialThemeClassName = "newYear";
     }
   } else {
-    specialThemeClassName = "default";
+    if (isLightTheme) {
+      specialThemeClassName = "light";
+    } else if (isDarkTheme) {
+      specialThemeClassName = "dark";
+    } else {
+      // TODO: calcualate theme using device theme
+    }
   }
 
   return (
