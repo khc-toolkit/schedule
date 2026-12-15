@@ -15,9 +15,30 @@ export default function useTheme() {
   const isDarkTheme = theme === THEMES.dark;
   const isAutoTheme = theme === THEMES.auto;
 
+  const setLight = () => {
+    setTheme(THEMES.light);
+    if (!isAutoTheme) {
+      localStorage.setItem(STORAGE_KEY, THEMES.light);
+    }
+  };
+
+  const setDark = () => {
+    setTheme(THEMES.dark);
+    if (!isAutoTheme) {
+      localStorage.setItem(STORAGE_KEY, THEMES.dark);
+    }
+  };
+
+  const setAuto = () => {
+    setTheme(THEMES.auto);
+  };
+
   return {
     isLightTheme,
     isDarkTheme,
     isAutoTheme,
+    setLight,
+    setDark,
+    setAuto,
   };
 }

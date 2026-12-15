@@ -1,5 +1,6 @@
 // libs
 import { Routes, Route, Navigate } from "react-router-dom";
+import { useEffect } from "react";
 
 // pages
 import HomePage from "./pages/HomePage";
@@ -26,7 +27,9 @@ import "./app.css";
 
 function App() {
   const { isSpecialThemeActive, isNewYear } = useSpecialTheme();
-  const { isLightTheme, isDarkTheme } = useTheme();
+  const { isLightTheme, isDarkTheme, isAutoTheme, setLight, setDark } =
+    useTheme();
+
   let specialThemeClassName = "";
 
   if (isSpecialThemeActive) {
@@ -38,10 +41,25 @@ function App() {
       specialThemeClassName = "light";
     } else if (isDarkTheme) {
       specialThemeClassName = "dark";
-    } else {
-      // TODO: calcualate theme using device theme
     }
   }
+
+  useEffect(() => {
+    if (!isAutoTheme) return;
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+
+    const handleChange = (event) => {
+      event.matches ? setDark() : setLight();
+    };
+
+    handleChange(media);
+
+    media.addEventListener("change", handleChange);
+
+    return () => {
+      media.removeEventListener("change", handleChange);
+    };
+  }, []);
 
   return (
     <div className={specialThemeClassName}>
