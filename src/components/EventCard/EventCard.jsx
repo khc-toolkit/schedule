@@ -12,8 +12,16 @@ import timerFormatWithTitle from "../../utils/timerFormatWithTitle";
 import classes from "./styles.module.css";
 
 export default function EventCard({ data }) {
-  const { title, place, date, isPrev, isExam, isDiploma, availableBefore } =
-    data;
+  const {
+    title,
+    place,
+    date,
+    isPrev,
+    isExam,
+    isDiploma,
+    isShowDuration,
+    availableBefore,
+  } = data;
 
   const dateStarted = new Date(date);
   const dateEnded = new Date(availableBefore);
@@ -74,7 +82,11 @@ export default function EventCard({ data }) {
           </div>
         )}
 
-        <p className={classes.duration}>{duration}</p>
+        {isShowDuration ? (
+          <p className={classes.duration}>{duration}</p>
+        ) : (
+          <p>տևողությունը - 🤷‍♂️</p>
+        )}
       </div>
     </div>
   );

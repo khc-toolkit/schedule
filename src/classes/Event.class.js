@@ -7,6 +7,12 @@ export default class Event {
     this.isPrev = false;
     this.isExam = false;
     this.isDiploma = false;
+    this.isShowDuration = true;
+  }
+
+  setHideDuration() {
+    this.isShowDuration = false;
+    return this;
   }
 
   setIsPrev() {
