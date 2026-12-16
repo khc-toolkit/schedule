@@ -2,11 +2,11 @@
 import { MdToday } from "react-icons/md";
 import { MdPlace } from "react-icons/md";
 import { IoIosTimer } from "react-icons/io";
-import { MdOutlineKeyboardDoubleArrowRight } from "react-icons/md";
 
 // utils
 import dateFormat from "../../utils/dateFormat";
 import timeFormat from "../../utils/timeFormat";
+import timerFormatWithTitle from "../../utils/timerFormatWithTitle";
 
 // styles
 import classes from "./styles.module.css";
@@ -24,6 +24,10 @@ export default function EventCard({ data }) {
   const isFinishedAndNotPrev = isStarted && isFinished && !isPrev;
 
   if (isFinishedAndNotPrev) return;
+
+  const duration = timerFormatWithTitle(
+    (new Date(availableBefore) - new Date(date)) / 1000,
+  );
 
   return (
     <div className={classes.root}>
@@ -56,7 +60,7 @@ export default function EventCard({ data }) {
       <p className={classes.title}>{title}</p>
 
       {place && (
-        <div className={`${classes.place} ${classes.withIcon}`}>
+        <div className={classes.place}>
           <MdPlace />
           <p>{place}</p>
         </div>
@@ -64,23 +68,13 @@ export default function EventCard({ data }) {
 
       <div className={classes.dates}>
         {date && (
-          <div className={`${classes.date} ${classes.withIcon}`}>
+          <div className={classes.date}>
             <MdToday />
             <p>{dateFormat(date, false, false)}</p>
           </div>
         )}
 
-        {availableBefore && (
-          <>
-            <MdOutlineKeyboardDoubleArrowRight />
-            <div className={`${classes.date} ${classes.withIcon}`}>
-              <MdToday />
-              <p>
-                {availableBefore && dateFormat(availableBefore, false, false)}
-              </p>
-            </div>
-          </>
-        )}
+        <p className={classes.duration}>{duration}</p>
       </div>
     </div>
   );
