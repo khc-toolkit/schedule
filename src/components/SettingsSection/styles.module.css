@@ -1,0 +1,16 @@
+.root {
+}
+
+.title {
+  margin-bottom: 8px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--outline-variant);
+  border: 1px solid var(--outline-variant);
+}

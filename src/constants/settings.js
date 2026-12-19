@@ -1,12 +1,18 @@
 // constants
 import SPECIAL_THEMES from "./specialThemes";
 
+const sections = {
+  general: "Ընդհանուր",
+  specialTheme: "Հատուկ թեմա",
+};
+
 export const optionsValues = {
   specialTheme: {
     name: "Հատուկ թեմա",
     defaultValue: true,
     key: "s_specialTheme",
     onlyFor: null,
+    section: sections.general,
   },
 
   lessonIconsDisabled: {
@@ -14,6 +20,7 @@ export const optionsValues = {
     defaultValue: false,
     key: "s_lessonIconsDisabled",
     onlyFor: null,
+    section: sections.general,
   },
 
   new_year_lights: {
@@ -21,6 +28,7 @@ export const optionsValues = {
     defaultValue: false,
     key: "s_ny_lights",
     onlyFor: SPECIAL_THEMES.newYear,
+    section: sections.specialTheme,
   },
 
   new_year_snowfall: {
@@ -28,12 +36,14 @@ export const optionsValues = {
     defaultValue: false,
     key: "s_ny_snowfall",
     onlyFor: SPECIAL_THEMES.newYear,
+    section: sections.specialTheme,
   },
 
   // notMergeLessonNumbers: { // for practice mode
   //   name: "Լսարանի թվերը անջատ ցույց տալ",
   //   defaultValue: true,
   //   key: "s_notMergeLessonNumbers",
+  //   section: sections.general
   // },
 };
 

@@ -4,27 +4,26 @@ import { GrStorage } from "react-icons/gr";
 import { RiArrowRightWideFill } from "react-icons/ri";
 
 // components
-import SettingsOption from "../../components/SettingsOption";
+import SettingsSection from "../../components/SettingsSection";
+
+// utils
+import dividedSettingsToCategories from "../../utils/dividedSettingsToCategories";
 
 // constants
 import routes from "../../constants/routes";
-import { optionsValues, optionsKeys } from "../../constants/settings";
+import { optionsKeys } from "../../constants/settings";
 
 // styles
 import classes from "./styles.module.css";
 
 export default function SettingsPage() {
+  const options = dividedSettingsToCategories(optionsKeys);
+
   return (
     <div className={classes.root}>
-      <div className={classes.options}>
-        {optionsKeys.map((optionKey) => (
-          <SettingsOption
-            optionData={optionsValues[optionKey]}
-            optionKey={optionKey}
-            key={optionKey}
-          />
-        ))}
-      </div>
+      {options.map((settings, ind) => (
+        <SettingsSection data={settings} key={ind} />
+      ))}
 
       <Link to={routes.STORAGE} className={`${classes.link}`}>
         <div className={classes.leftSection}>
