@@ -82,11 +82,7 @@ export default function EventCard({ data }) {
           </div>
         )}
 
-        {isShowDuration ? (
-          <p className={classes.duration}>{duration}</p>
-        ) : (
-          <p>տևողությունը - 🤷‍♂️</p>
-        )}
+        {isShowDuration && <p className={classes.duration}>{duration}</p>}
       </div>
     </div>
   );

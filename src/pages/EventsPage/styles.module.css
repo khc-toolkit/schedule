@@ -5,6 +5,8 @@
 }
 
 .events {
+  max-height: calc(100dvh - 240px);
+  overflow-y: auto;
   display: flex;
   flex-direction: column;
   gap: 10px;

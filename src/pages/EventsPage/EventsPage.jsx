@@ -21,13 +21,6 @@ export default function EventsPage() {
 
   return (
     <div className={classes.root}>
-      {isHasPrevEvents && (
-        <DoubleEventChanger
-          isWaitingEvent={isWaitingEvent}
-          setIsWaitingEvent={setIsVaitingEvent}
-        />
-      )}
-
       <div className={classes.events}>
         {eventsList.length === 0 ? (
           <EmptyMessage text={"Միջոցառումներ չկան"} />
@@ -37,6 +30,13 @@ export default function EventsPage() {
           ))
         )}
       </div>
+
+      {isHasPrevEvents && (
+        <DoubleEventChanger
+          isWaitingEvent={isWaitingEvent}
+          setIsWaitingEvent={setIsVaitingEvent}
+        />
+      )}
     </div>
   );
 }
