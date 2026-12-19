@@ -1,7 +1,7 @@
 // constants
 import SPECIAL_THEMES from "./specialThemes";
 
-const optionsValues = {
+export const optionsValues = {
   specialTheme: {
     name: "Հատուկ թեմա",
     defaultValue: true,
@@ -37,11 +37,4 @@ const optionsValues = {
   // },
 };
 
-const optionsKeys = Object.keys(optionsValues);
-
-const SETTINGS = {
-  optionsValues,
-  optionsKeys,
-};
-
-export default SETTINGS;
+export const optionsKeys = Object.keys(optionsValues);

@@ -3,7 +3,7 @@ import { useState } from "react";
 import { RiDeleteBin6Line } from "react-icons/ri";
 
 // constants
-import SETTINGS from "../../constants/settings";
+import { optionsValues, optionsKeys } from "../../constants/settings";
 import VERSIONS from "../../constants/versions";
 
 // styles
@@ -11,7 +11,6 @@ import classes from "./styles.module.css";
 
 export default function Storage() {
   const [storageLength, setStorageLength] = useState(localStorage.length);
-  const { optionsValues, optionsKeys } = SETTINGS;
 
   const whiteListKeys = new Set();
 

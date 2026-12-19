@@ -13,7 +13,7 @@ import getDateTime from "../../utils/getDateTime";
 import useSettingsOption from "../../customHooks/useSettingsOption";
 
 // constants
-import settings from "../../constants/settings";
+import { optionsValues } from "../../constants/settings";
 import lessonStatuses from "../../constants/lessonStatuses";
 
 // styles
@@ -42,8 +42,6 @@ export default function Lesson({ data }) {
       return null;
     }
   });
-
-  const { optionsValues } = settings;
 
   const interval = useRef(null);
 

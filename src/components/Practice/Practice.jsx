@@ -9,15 +9,13 @@ import { MdPlace } from "react-icons/md";
 import useSettingsOption from "../../customHooks/useSettingsOption";
 
 // constants
-import settings from "../../constants/settings";
+import { optionsValues } from "../../constants/settings";
 
 // styles
 import classes from "./styles.module.css";
 
 export default function Practice({ data }) {
   const { lecturers, b, f, r, fullRoom, start, end } = data;
-
-  const { optionsValues } = settings;
 
   const [isNotMergeLessonNumbers] = useSettingsOption(
     optionsValues.notMergeLessonNumbers,

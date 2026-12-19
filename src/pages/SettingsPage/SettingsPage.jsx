@@ -8,14 +8,12 @@ import SettingsOption from "../../components/SettingsOption";
 
 // constants
 import routes from "../../constants/routes";
-import SETTINGS from "../../constants/settings";
+import { optionsValues, optionsKeys } from "../../constants/settings";
 
 // styles
 import classes from "./styles.module.css";
 
 export default function SettingsPage() {
-  const { optionsValues, optionsKeys } = SETTINGS;
-
   return (
     <div className={classes.root}>
       <div className={classes.options}>

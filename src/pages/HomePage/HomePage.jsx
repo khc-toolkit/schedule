@@ -15,12 +15,10 @@ import useSpecialTheme from "../../customHooks/useSpecialTheme";
 import useWhatsNew from "../../customHooks/useWhatsNew";
 
 // constants
-import SETTINGS from "../../constants/settings";
+import { optionsValues } from "../../constants/settings";
 
 // styles
 import classes from "./styles.module.css";
-
-const { optionsValues } = SETTINGS;
 
 export default function HomePage() {
   const [isHideSnowFall] = useSettingsOption(optionsValues.new_year_snowfall);

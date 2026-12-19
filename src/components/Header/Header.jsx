@@ -2,7 +2,7 @@
 import { useLocation } from "react-router-dom";
 
 // config
-import SETTINGS from "../../constants/settings";
+import { optionsValues } from "../../constants/settings";
 
 // hooks
 import useSettingsOption from "../../customHooks/useSettingsOption";
@@ -13,8 +13,6 @@ import routeTitles from "../../constants/routesTitles";
 
 // styles
 import classes from "./styles.module.css";
-
-const { optionsValues } = SETTINGS;
 
 export default function Header() {
   const { pathname } = useLocation();

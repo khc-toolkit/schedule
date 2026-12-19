@@ -2,7 +2,7 @@
 import { createSlice } from "@reduxjs/toolkit";
 
 // constants
-import SETTINGS from "../../constants/settings";
+import { optionsValues } from "../../constants/settings";
 
 const settingsSlice = createSlice({
   name: "settingsSlice",
@@ -27,8 +27,8 @@ export const { updateOption } = settingsSlice.actions;
 function initOptionsState() {
   const options = {};
 
-  for (const optionKey in SETTINGS.optionsValues) {
-    const optionData = SETTINGS.optionsValues[optionKey];
+  for (const optionKey in optionsValues) {
+    const optionData = optionsValues[optionKey];
     const { key, defaultValue } = optionData;
     const value = JSON.parse(localStorage.getItem(key)) ?? defaultValue;
     options[key] = value;
