@@ -1,7 +1,6 @@
 // libs
-import { IoMenu } from "react-icons/io5";
 import { IoCloseOutline } from "react-icons/io5";
-
+import { GoKebabHorizontal } from "react-icons/go";
 // components
 import NavLink from "../NavLink/NavLink";
 
@@ -38,9 +37,9 @@ export default function Navigation({ isOpenSideMenu, setIsOpenSideMenu }) {
         {isHasRestNav && isShowBurgerMenu && (
           <button className={classes.menu} onClick={toggleMenu}>
             {isOpenSideMenu ? (
-              <IoCloseOutline size={50} />
+              <IoCloseOutline size={40} />
             ) : (
-              <IoMenu size={40} />
+              <GoKebabHorizontal size={40} />
             )}
           </button>
         )}
