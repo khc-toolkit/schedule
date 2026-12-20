@@ -26,8 +26,8 @@
   padding: 10px 15px;
   border-radius: 50px;
   text-decoration: none;
-  background: var(--secondary-container);
-  color: var(--on-secondary-container);
+  background: var(--primary);
+  color: var(--on-primary);
 }
 
 .link svg {
