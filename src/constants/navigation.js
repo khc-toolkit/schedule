@@ -17,13 +17,13 @@ import ROUTES from "./routes";
 import VERSIONS from "./versions";
 
 const NAVIGATION = [
-  new Nav(ROUTES.SCHEDULE, <FaClock />, <FiClock />),
+  new Nav(ROUTES.SCHEDULE, <FaClock />, <FiClock />).disable(),
   new Nav(
     ROUTES.SCHEDULE_WEEK,
     <BsCalendar2WeekFill size={36} />,
     <BsCalendar4Week size={36} />,
-  ),
-  new Nav(ROUTES.PRACTICE, <GoCommandPalette />),
+  ).disable(),
+  new Nav(ROUTES.PRACTICE, <GoCommandPalette />).disable(),
   new Nav(ROUTES.EVENTS, <FaStar />, <FiStar />, VERSIONS.EVENTS).main(),
   new Nav(
     ROUTES.GENERAL_INFO,
