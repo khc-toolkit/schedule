@@ -9,9 +9,9 @@ export default function timerFormatWithTitle(inputSeconds) {
   const hours = Math.floor((inputSeconds % 86400) / 3600);
   const minutes = Math.floor((inputSeconds % 3600) / 60);
 
-  if (days > 0) result += `${days}օր`;
-  if (hours > 0) result += ` ${hours}ժ`;
-  if (minutes > 0) result += ` ${minutes}ր`;
+  if (days > 0) result += `${days} օր`;
+  if (hours > 0) result += ` ${hours} ժ․`;
+  if (minutes > 0) result += ` ${minutes} ր․`;
 
   return result.trim();
 }

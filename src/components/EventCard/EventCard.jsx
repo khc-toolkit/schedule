@@ -2,7 +2,7 @@
 import { MdToday } from "react-icons/md";
 import { MdPlace } from "react-icons/md";
 import { IoIosTimer } from "react-icons/io";
-
+import { CgSandClock } from "react-icons/cg";
 // utils
 import dateFormat from "../../utils/dateFormat";
 import timeFormat from "../../utils/timeFormat";
@@ -82,7 +82,11 @@ export default function EventCard({ data }) {
           </div>
         )}
 
-        {isShowDuration && <p className={classes.duration}>{duration}</p>}
+        {isShowDuration && (
+          <p className={classes.duration}>
+            <CgSandClock /> {duration}
+          </p>
+        )}
       </div>
     </div>
   );
