@@ -53,7 +53,10 @@ export default function EventCard({ data }) {
                 )}
               </div>
             ) : (
-              <p>Մնաց {timeFormat(date)}</p>
+              <p>
+                Մնաց{" "}
+                {timerFormatWithTitle((new Date(date) - Date.now()) / 1000)}
+              </p>
             )}
           </div>
         )}
