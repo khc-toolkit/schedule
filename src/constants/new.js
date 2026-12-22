@@ -4,7 +4,7 @@ import UpdateItem from "../classes/UpdateItem.class";
 // constants
 // import ROUTES from "../constants/routes";
 
-const lastUpdateAt = "2026-12-19T16:56:07.655Z";
+const lastUpdateAt = "2026-12-22T18:31:10.858Z";
 
 const updates = {
   lastUpdateAt,
