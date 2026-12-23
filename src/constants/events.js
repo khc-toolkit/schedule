@@ -30,73 +30,57 @@ const allEvents = [
     ITEMS.mathAnalysis,
     "2/100",
     "2026-12-23T14:00:00+04:00",
-    "2026-12-23T16:00:00+04:00",
-  )
-    .setIsExam()
-    .setHideDuration(),
+    "2026-12-23T17:00:00+04:00",
+  ).setIsExam(),
 
   new Event(
     ITEMS.english,
     "1/408",
     "2026-12-28T10:00:00+04:00",
-    "2026-12-28T12:00:00+04:00",
-  )
-    .setIsExam()
-    .setHideDuration(),
+    "2026-12-28T13:00:00+04:00",
+  ).setIsExam(),
 
   new Event(
     ITEMS.armenianHistory,
     "1/V1 հարկ",
     "2027-01-04T11:00:00+04:00",
-    "2027-01-04T13:00:00+04:00",
-  )
-    .setIsExam()
-    .setHideDuration(),
+    "2027-01-04T14:00:00+04:00",
+  ).setIsExam(),
 
   new Event(
     ITEMS.lifeSafety,
     "1/404",
     "2027-01-07T11:00:00+04:00",
-    "2027-01-07T13:00:00+04:00",
-  )
-    .setIsExam()
-    .setHideDuration(),
+    "2027-01-07T14:00:00+04:00",
+  ).setIsExam(),
 
   new Event(
     ITEMS.ecology,
     "1/408",
     "2027-01-07T10:00:00+04:00",
-    "2027-01-07T12:00:00+04:00",
-  )
-    .setIsExam()
-    .setHideDuration(),
+    "2027-01-07T13:00:00+04:00",
+  ).setIsExam(),
 
   new Event(
     ITEMS.armenianLanguage,
     "1/404",
     "2027-01-11T11:00:00+04:00",
-    "2027-01-11T13:00:00+04:00",
-  )
-    .setIsExam()
-    .setHideDuration(),
+    "2027-01-11T14:00:00+04:00",
+  ).setIsExam(),
 
   new Event(
     ITEMS.cybersecurity,
     "1/213",
     "2027-01-13T10:00:00+04:00",
-    "2027-01-13T12:00:00+04:00",
-  )
-    .setIsExam()
-    .setHideDuration(),
+    "2027-01-13T13:00:00+04:00",
+  ).setIsExam(),
 
   new Event(
     ITEMS.algoritms,
     "1/213",
     "2027-01-18T12:30:00+04:00",
-    "2027-01-18T14:30:00+04:00",
-  )
-    .setIsExam()
-    .setHideDuration(),
+    "2027-01-18T15:30:00+04:00",
+  ).setIsExam(),
 ];
 
 allEvents.sort(
