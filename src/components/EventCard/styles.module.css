@@ -48,6 +48,12 @@
   color: var(--on-indigo);
 }
 
+.tipExamFinished {
+  background: none;
+  color: var(--on-background);
+  border: 1px solid var(--outline);
+}
+
 .startedTimer {
   background: var(--tertiary-container);
   color: var(--on-tertiary-container);

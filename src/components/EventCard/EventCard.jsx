@@ -62,7 +62,11 @@ export default function EventCard({ data }) {
         )}
 
         {isExam && (
-          <p className={`${classes.tip} ${classes.tipExam}`}>Քննություն</p>
+          <p
+            className={`${classes.tip} ${classes.tipExam} ${isFinished && classes.tipExamFinished}`}
+          >
+            Քննություն
+          </p>
         )}
 
         {isDiploma && <p className={classes.tip}>Դիպլոմային</p>}
