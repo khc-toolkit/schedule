@@ -31,21 +31,6 @@ export default function GeneralInfoPage() {
           <RiArrowRightWideFill color="#595E6D" size="1.5rem" />
         </Link>
       </div>
-
-      <div className={classes.telegramContainer}>
-        <Link
-          to={"https://t.me/+yX4R8wff6PQxOTIy"}
-          target="_blank"
-          className={`${classes.telegram}`}
-        >
-          <RiTelegram2Fill size="1.8rem" />
-          <span>Telegram</span>
-        </Link>
-
-        <p className={classes.tip}>
-          Միացեք պաշտոնական Telegram ալիքին՝ արագ ծանուցումներ ստանալու համար։
-        </p>
-      </div>
     </div>
   );
 }

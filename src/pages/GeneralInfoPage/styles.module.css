@@ -51,29 +51,6 @@
   color: var(--on-surface-variant);
 }
 
-.telegramContainer {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.telegram {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  border-radius: 10px;
-  padding: 10px;
-  text-decoration: none;
-  background-color: #0088cc;
-  color: #ffffff;
-
-  span {
-    font-size: 1.1rem;
-    transform: translateY(3px);
-  }
-}
-
 .tip {
   text-align: center;
   color: var(--on-surface-variant);
