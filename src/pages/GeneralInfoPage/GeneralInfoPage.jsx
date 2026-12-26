@@ -2,7 +2,6 @@
 import { Link } from "react-router-dom";
 import { LiaChalkboardTeacherSolid } from "react-icons/lia";
 import { LuBookText } from "react-icons/lu";
-import { RiTelegram2Fill } from "react-icons/ri";
 import { RiArrowRightWideFill } from "react-icons/ri";
 
 // constants
