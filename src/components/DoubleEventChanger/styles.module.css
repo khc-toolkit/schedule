@@ -3,21 +3,22 @@
   bottom: 90px;
   left: 0;
   right: 0;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   width: calc(100% - 30px);
   margin: auto;
-  height: 45px;
-  padding: 25px 0;
+  padding: 0;
   border-color: var(--outline-variant);
   background: var(--surface-bright);
 }
 
 .statusText {
-  font-weight: bold;
-  font-size: 21px;
+  /* font-weight: bold; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 45px;
+  font-size: 16px;
   color: var(--on-surface);
 }
 
@@ -33,12 +34,17 @@
   height: 100%;
 }
 
-.point {
-  padding: 5px;
-  border-radius: 50%;
-  background-color: var(--outline);
+.active {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 50%;
+  border-radius: 10px;
+  border: 1px solid var(--primary);
+  transition: 0.3s;
 }
 
-.pointActive {
-  background-color: var(--primary);
+.right {
+  left: 50%;
 }

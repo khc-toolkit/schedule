@@ -9,20 +9,12 @@ export default function DoubleEventChanger({
 
   return (
     <button className={classes.root} onClick={onClick}>
-      <div>
-        <p className={classes.statusText}>
-          {isWaitingEvent ? "Ակնկալվող" : "Ավարտված"}{" "}
-        </p>
-      </div>
+      <p className={classes.statusText}>Ակնկալվող</p>
+      <p className={classes.statusText}>Ավարտված</p>
 
-      <div className={classes.statusBox}>
-        <div
-          className={`${classes.point} ${isWaitingEvent && classes.pointActive}`}
-        ></div>
-        <div
-          className={`${classes.point} ${!isWaitingEvent && classes.pointActive}`}
-        ></div>
-      </div>
+      <div
+        className={`${classes.active} ${!isWaitingEvent && classes.right}`}
+      ></div>
     </button>
   );
 }
